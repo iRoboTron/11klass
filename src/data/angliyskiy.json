@@ -1,0 +1,1088 @@
+{
+  "subject_id": "angliyskiy",
+  "subject": "Английский язык",
+  "icon": "🇬🇧",
+  "source": "docs/extracted/angliyskiy_test.txt",
+  "topics": [
+    {
+      "id": "idioms",
+      "title": "Идиомы и устойчивые выражения"
+    },
+    {
+      "id": "translation_global",
+      "title": "Перевод сложных предложений (общественная лексика)"
+    },
+    {
+      "id": "grammar_clauses",
+      "title": "Грамматика: определительные придаточные и предлоги"
+    },
+    {
+      "id": "grammar_tenses",
+      "title": "Грамматика: времена и неличные формы глагола"
+    },
+    {
+      "id": "vocabulary",
+      "title": "Лексика: выбор слова по значению"
+    },
+    {
+      "id": "translation_feelings_phrases",
+      "title": "Перевод: чувства, желания и вопросы о себе"
+    },
+    {
+      "id": "translation_professions",
+      "title": "Перевод: профессии и занятия"
+    }
+  ],
+  "questions": [
+    {
+      "id": "eng-001",
+      "topic": "idioms",
+      "question": "Выберите правильный вариант перевода фразы \"to take for granted\":",
+      "context": null,
+      "options": [
+        "принимать как должное",
+        "воспринимать как данность",
+        "брать с собой",
+        "принимать как факт"
+      ],
+      "answer": 0,
+      "explanation": "Идиома \"to take for granted\" означает «принимать как должное» — то есть считать что-то само собой разумеющимся, не задумываясь о его ценности (например, \"We often take our health for granted\" — «Мы часто считаем своё здоровье само собой разумеющимся»). Вариант «принимать как должное» — это устойчивый, общепринятый перевод данной идиомы в учебниках.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-021",
+      "topic": "idioms",
+      "question": "Выберите правильный вариант перевода фразы \"to get along with\":",
+      "context": null,
+      "options": [
+        "ссориться с",
+        "ладить с",
+        "расставаться с",
+        "соглашаться с"
+      ],
+      "answer": 1,
+      "explanation": "Фразовый глагол \"to get along with\" означает «ладить с кем-либо», иметь хорошие, дружеские отношения (например, \"She gets along well with her colleagues\" — «Она хорошо ладит со своими коллегами»). Не путать с \"to get on with\" (синоним) и \"to fall out with\" — «поссориться с».",
+      "needs_review": false
+    },
+    {
+      "id": "eng-041",
+      "topic": "idioms",
+      "question": "Выберите правильный вариант перевода фразы \"to keep in touch\":",
+      "context": null,
+      "options": [
+        "не соглашаться",
+        "терять связь",
+        "поддерживать связь",
+        "быть на связи"
+      ],
+      "answer": 2,
+      "explanation": "Идиома \"to keep in touch\" означает «поддерживать связь, контакт» с кем-то, обычно после расставания или на расстоянии (например, \"Let's keep in touch!\" — «Давай поддерживать связь!»). Противоположное по смыслу выражение — \"to lose touch\" («терять связь»).",
+      "needs_review": false
+    },
+    {
+      "id": "eng-061",
+      "topic": "idioms",
+      "question": "Выберите правильный вариант перевода фразы \"to make a difference\":",
+      "context": null,
+      "options": [
+        "не иметь значения",
+        "иметь значение",
+        "делать разницу",
+        "создавать различия"
+      ],
+      "answer": 1,
+      "explanation": "Идиома \"to make a difference\" означает «иметь значение», «играть важную роль», «вносить вклад» (например, \"Every small action makes a difference\" — «Каждое маленькое действие имеет значение»). Не путать с буквальным переводом «делать разницу», который не является идиоматическим английским выражением.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-002",
+      "topic": "translation_global",
+      "question": "Переведите на английский: \"Современные технологии оказывают огромное влияние на нашу жизнь\".",
+      "context": null,
+      "options": [
+        "Modern technologies have a little impact on our lives.",
+        "Modern technologies have a huge impact on our lives.",
+        "Modern technologies have no impact on our lives.",
+        "Modern technologies have a negative impact on our lives."
+      ],
+      "answer": 1,
+      "explanation": "Русское «огромное влияние» переводится как \"a huge impact\" (huge — огромный, большой по силе). Остальные варианты искажают смысл: \"a little impact\" — «небольшое влияние», \"no impact\" — «никакого влияния», \"a negative impact\" — «негативное влияние», что не соответствует нейтрально-положительному «оказывают огромное влияние» в исходном предложении.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-022",
+      "topic": "translation_global",
+      "question": "Переведите на английский: \"Глобализация оказывает влияние на все сферы нашей жизни\".",
+      "context": null,
+      "options": [
+        "Globalization affects only some spheres of our lives.",
+        "Globalization affects all spheres of our lives.",
+        "Globalization doesn't affect our lives.",
+        "Globalization has a negative impact on our lives."
+      ],
+      "answer": 1,
+      "explanation": "Фраза «оказывает влияние на все сферы нашей жизни» переводится как \"affects all spheres of our lives\", где \"all\" передаёт слово «все». Глагол \"affect\" — «влиять, воздействовать на что-либо». Остальные варианты содержат отрицание (\"doesn't affect\"), ограничение (\"only some spheres\") или добавляют негативную оценку (\"negative impact\"), которой нет в оригинале.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-042",
+      "topic": "translation_global",
+      "question": "Переведите на английский: \"Экологические проблемы являются одной из самых важных проблем нашего времени\".",
+      "context": null,
+      "options": [
+        "Ecological problems are not important.",
+        "Ecological problems are one of the most important issues of our time.",
+        "Ecological problems are easy to solve.",
+        "Ecological problems are not relevant anymore."
+      ],
+      "answer": 1,
+      "explanation": "Конструкция «являются одной из самых важных проблем» переводится как \"are one of the most important issues\" — превосходная степень прилагательного important (\"the most important\") в сочетании с \"one of the\" («один из»). Слово \"issues\" здесь синонимично \"problems\" и часто используется в формальном стиле для обозначения проблем общественной важности.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-062",
+      "topic": "translation_global",
+      "question": "Переведите на английский: \"Искусственный интеллект быстро развивается и меняет мир\".",
+      "context": null,
+      "options": [
+        "Artificial intelligence is developing slowly and doesn't affect the world.",
+        "Artificial intelligence is developing rapidly and changing the world.",
+        "Artificial intelligence is not important.",
+        "Artificial intelligence is a threat to humanity."
+      ],
+      "answer": 1,
+      "explanation": "«Быстро развивается» — \"is developing rapidly\" (Present Continuous для процесса, происходящего в настоящем времени и продолжающегося), «и меняет мир» — \"and changing the world\" (второе действие в той же временной форме). Слово \"rapidly\" точно передаёт «быстро», в отличие от \"slowly\" в первом варианте, который меняет смысл на противоположный.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-003",
+      "topic": "grammar_clauses",
+      "question": "Выберите правильный вариант для завершения предложения: \"Despite ___ efforts, the project was not successful.\"",
+      "context": null,
+      "options": [
+        "their",
+        "them",
+        "their",
+        "theirs"
+      ],
+      "answer": 0,
+      "explanation": "После предлога \"despite\" («несмотря на») перед существительным \"efforts\" нужен притяжательный определитель (possessive determiner) \"their\" — «их усилия» (\"Despite their efforts...\"). Форма \"them\" — объектное местоимение, оно не ставится перед существительным; \"theirs\" — абсолютная притяжательная форма, употребляется самостоятельно, без существительного (\"This is theirs\"). В исходном тесте варианты А и В совпадают (оба «their») — это опечатка источника, поэтому вопрос помечен для проверки.",
+      "needs_review": true
+    },
+    {
+      "id": "eng-023",
+      "topic": "grammar_clauses",
+      "question": "Выберите правильный вариант для завершения предложения: \"The company, ___ headquarters are located in New York, is expanding globally.\"",
+      "context": null,
+      "options": [
+        "which",
+        "whose",
+        "who",
+        "whom"
+      ],
+      "answer": 1,
+      "explanation": "Относительное местоимение \"whose\" используется для выражения принадлежности («чей, чьи») и может относиться как к людям, так и к неодушевлённым предметам/организациям: \"The company, whose headquarters are located in New York...\" — «Компания, штаб-квартира которой находится в Нью-Йорке...». \"Which\" не может вводить притяжательную конструкцию, а \"who/whom\" употребляются только с людьми.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-043",
+      "topic": "grammar_clauses",
+      "question": "Выберите правильный вариант для завершения предложения: \"The scientist, ___ research was groundbreaking, received a prestigious award.\"",
+      "context": null,
+      "options": [
+        "which",
+        "whose",
+        "who",
+        "whom"
+      ],
+      "answer": 1,
+      "explanation": "Местоимение \"whose\" вводит определительное придаточное предложение со значением принадлежности: \"The scientist, whose research was groundbreaking...\" — «Учёный, чьё исследование было новаторским...». Здесь \"research\" принадлежит учёному, поэтому нужна притяжательная форма \"whose\", а не \"which\"/\"who\"/\"whom\".",
+      "needs_review": false
+    },
+    {
+      "id": "eng-063",
+      "topic": "grammar_clauses",
+      "question": "Выберите правильный вариант для завершения предложения: \"The book, ___ cover is very attractive, is a bestseller.\"",
+      "context": null,
+      "options": [
+        "which",
+        "whose",
+        "who",
+        "whom"
+      ],
+      "answer": 1,
+      "explanation": "Местоимение \"whose\" используется для выражения принадлежности и в данном случае относится к неодушевлённому предмету — книге: \"The book, whose cover is very attractive...\" — «Книга, обложка которой очень привлекательна...». \"Which\" заменило бы подлежащее целиком (\"the book\"), а не его часть («обложка книги»), поэтому не подходит.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-005",
+      "topic": "grammar_tenses",
+      "question": "Выберите правильную форму Past Perfect Continuous: \"They ___ (work) on the project for a year before it was finished.\"",
+      "context": null,
+      "options": [
+        "worked",
+        "had worked",
+        "had been working",
+        "were working"
+      ],
+      "answer": 2,
+      "explanation": "Past Perfect Continuous (\"had been working\") образуется по схеме had + been + V-ing и обозначает длительное действие, которое происходило до определённого момента в прошлом и подчёркивает его продолжительность: «Они работали над проектом в течение года, прежде чем он был закончен» — \"They had been working on the project for a year before it was finished.\" Указание на длительность (\"for a year\") и фон в прошлом (\"before it was finished\") — типичные маркеры этого времени.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-011",
+      "topic": "grammar_tenses",
+      "question": "Выберите правильную форму Conditional I: \"If you ___ (heat) water to 100 degrees Celsius, it boils.\"",
+      "context": null,
+      "options": [
+        "hat",
+        "heat",
+        "heated",
+        "will heat"
+      ],
+      "answer": 1,
+      "explanation": "Conditional I (нулевой/первый тип условных предложений для общеизвестных фактов и закономерностей) строится с Present Simple в обоих частях: \"If you heat water to 100 degrees Celsius, it boils.\" — «Если нагреть воду до 100 градусов, она закипает». После \"if\" в условных предложениях I типа не используется будущее время (\"will\"), даже если речь идёт о будущем результате.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-017",
+      "topic": "grammar_tenses",
+      "question": "Выберите правильную форму Passive Voice: \"The article ___ (publish) next week.\"",
+      "context": null,
+      "options": [
+        "published",
+        "was published",
+        "is publishing",
+        "will be published"
+      ],
+      "answer": 3,
+      "explanation": "Passive Voice (страдательный залог) для будущего времени образуется по схеме will + be + V3 (причастие прошедшего времени): \"The article will be published next week.\" — «Статья будет опубликована на следующей неделе». Подлежащее (\"the article\") является объектом действия (статью публикуют), а не его исполнителем, поэтому используется страдательный залог.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-025",
+      "topic": "grammar_tenses",
+      "question": "Выберите правильную форму Future Perfect Continuous: \"By next year, they ___ (work) on the project for two years.\"",
+      "context": null,
+      "options": [
+        "will work",
+        "will have worked",
+        "will have been working",
+        "are working"
+      ],
+      "answer": 2,
+      "explanation": "Future Perfect Continuous (\"will have been working\") образуется по схеме will + have + been + V-ing и обозначает действие, которое будет продолжаться в течение определённого периода времени до указанного момента в будущем: «К следующему году они будут работать над проектом уже два года» — \"By next year, they will have been working on the project for two years.\" Сочетание \"by + момент времени\" и указание длительности (\"for two years\") — характерные признаки этого времени.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-031",
+      "topic": "grammar_tenses",
+      "question": "Выберите правильную форму Conditional II: \"If I ___ (be) you, I would accept the offer.\"",
+      "context": null,
+      "options": [
+        "am",
+        "were",
+        "will be",
+        "would be"
+      ],
+      "answer": 1,
+      "explanation": "Conditional II (второй тип условных предложений, нереальное условие в настоящем/будущем) строится с Past Simple в условной части, причём для глагола \"to be\" в этом типе традиционно используется форма \"were\" для всех лиц: \"If I were you, I would accept the offer.\" — «Если бы я был на твоём месте, я бы принял предложение». Форма \"was\" допустима в разговорной речи, но в тестах правильным считается \"were\".",
+      "needs_review": false
+    },
+    {
+      "id": "eng-037",
+      "topic": "grammar_tenses",
+      "question": "Выберите правильную форму Participle I: \"___ (live) in a foreign country can be challenging.\"",
+      "context": null,
+      "options": [
+        "Lived",
+        "Living",
+        "To live",
+        "Live"
+      ],
+      "answer": 1,
+      "explanation": "Participle I (причастие настоящего времени / герундиальная форма на -ing) в начале предложения в роли подлежащего обозначает действие как процесс или понятие: \"Living in a foreign country can be challenging.\" — «Жить в другой стране может быть непросто». Форма \"to live\" (инфинитив) тоже грамматически возможна как подлежащее, но именно конструкция с -ing соответствует названию «Participle I» в задании, а \"Lived\"/\"Live\" не подходят по форме.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-045",
+      "topic": "grammar_tenses",
+      "question": "Выберите правильную форму Future Perfect: \"By the time you arrive, I ___ (finish) my work.\"",
+      "context": null,
+      "options": [
+        "will finish",
+        "will have finished",
+        "will be finishing",
+        "am finishing"
+      ],
+      "answer": 1,
+      "explanation": "Future Perfect (\"will have finished\") образуется по схеме will + have + V3 и используется для действия, которое будет завершено к определённому моменту в будущем: \"By the time you arrive, I will have finished my work.\" — «К тому времени, как ты приедешь, я закончу свою работу». Оборот \"by the time\" («к тому времени, как») — типичный сигнал для использования Future Perfect.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-051",
+      "topic": "grammar_tenses",
+      "question": "Выберите правильную форму Conditional III: \"If I ___ (know) about the concert, I would have gone.\"",
+      "context": null,
+      "options": [
+        "know",
+        "had known",
+        "would know",
+        "knew"
+      ],
+      "answer": 1,
+      "explanation": "Conditional III (третий тип условных предложений, нереальное условие в прошлом, которое уже невозможно изменить) строится с Past Perfect в условной части и \"would have + V3\" в главной: \"If I had known about the concert, I would have gone.\" — «Если бы я знал о концерте, я бы пошёл (но было уже поздно/я не знал)». Past Perfect (\"had known\") показывает, что событие относится к прошлому и сожаление о нём уже нельзя исправить.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-057",
+      "topic": "grammar_tenses",
+      "question": "Выберите правильную форму Participle II: \"___ (write) in simple language, the article was easy to understand.\"",
+      "context": null,
+      "options": [
+        "Wrote",
+        "Written",
+        "Writing",
+        "To write"
+      ],
+      "answer": 1,
+      "explanation": "Participle II (причастие прошедшего времени, V3) в начале предложения выражает причастный оборот со страдательным значением — действие, совершённое над предметом: \"Written in simple language, the article was easy to understand.\" — «Написанная простым языком, статья была легко понятна». Форма \"Written\" соответствует пассивному смыслу («статья была написана»), тогда как \"Writing\" (Participle I) выражало бы активное действие самого подлежащего.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-065",
+      "topic": "grammar_tenses",
+      "question": "Выберите правильную форму Present Perfect Continuous: \"I ___ (learn) English for five years.\"",
+      "context": null,
+      "options": [
+        "learned",
+        "have learned",
+        "have been learning",
+        "am learning"
+      ],
+      "answer": 2,
+      "explanation": "Present Perfect Continuous (\"have been learning\") образуется по схеме have/has + been + V-ing и обозначает действие, которое началось в прошлом и продолжается до настоящего момента, с акцентом на его длительность: \"I have been learning English for five years.\" — «Я изучаю английский язык уже пять лет (и продолжаю)». Указание периода с предлогом \"for\" («в течение») — классический маркер этого времени.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-007",
+      "topic": "vocabulary",
+      "question": "Выберите правильное слово: \"The ___ of the city is breathtaking.\" (панорама)",
+      "context": null,
+      "options": [
+        "landscape",
+        "skyline",
+        "cityscape",
+        "horizon"
+      ],
+      "answer": 1,
+      "explanation": "Слово \"skyline\" означает «линия горизонта города», «панорама городских построек на фоне неба» — именно это значение соответствует русскому слову «панорама» в контексте: \"The skyline of the city is breathtaking.\" — «Панорама города захватывает дух». \"Landscape\" — это природный «ландшафт», \"horizon\" — просто «горизонт» (линия, где небо встречается с землёй), а \"cityscape\" — близкое по смыслу слово, но менее частотное в значении «силуэт города на фоне неба».",
+      "needs_review": false
+    },
+    {
+      "id": "eng-009",
+      "topic": "vocabulary",
+      "question": "Выберите правильное слово: \"He ___ his career as a journalist.\" (начал)",
+      "context": null,
+      "options": [
+        "finished",
+        "started",
+        "continued",
+        "stopped"
+      ],
+      "answer": 1,
+      "explanation": "Глагол \"to start\" означает «начинать», что соответствует русскому «начал»: \"He started his career as a journalist.\" — «Он начал свою карьеру как журналист». \"Finished\" — «закончил», \"continued\" — «продолжил», \"stopped\" — «остановил/прекратил» — все они не соответствуют значению «начал».",
+      "needs_review": false
+    },
+    {
+      "id": "eng-013",
+      "topic": "vocabulary",
+      "question": "Выберите правильное слово: \"The ___ of the company is to provide quality services.\" (цель)",
+      "context": null,
+      "options": [
+        "mission",
+        "goal",
+        "vision",
+        "objective"
+      ],
+      "answer": 1,
+      "explanation": "Слово \"goal\" означает «цель» — конкретный результат, к которому стремятся: \"The goal of the company is to provide quality services.\" — «Цель компании — предоставлять качественные услуги». \"Mission\" — это «миссия», более общая формулировка предназначения организации; \"vision\" — «видение» (представление о будущем); \"objective\" тоже близко к «цели», но прямое лексическое соответствие подсказке («цель») здесь — слово \"goal\".",
+      "needs_review": true
+    },
+    {
+      "id": "eng-015",
+      "topic": "vocabulary",
+      "question": "Выберите правильное слово: \"She ___ her job because she was unhappy.\" (бросила)",
+      "context": null,
+      "options": [
+        "started",
+        "quit",
+        "continued",
+        "changed"
+      ],
+      "answer": 1,
+      "explanation": "Глагол \"to quit\" означает «бросить, уволиться, прекратить» — соответствует русскому «бросила»: \"She quit her job because she was unhappy.\" — «Она бросила работу, потому что была несчастна». \"Started\" — «начала», \"continued\" — «продолжила», \"changed\" — «сменила» (не передаёт идею полного отказа/уволения).",
+      "needs_review": false
+    },
+    {
+      "id": "eng-019",
+      "topic": "vocabulary",
+      "question": "Выберите правильное слово: \"The ___ of the project was a great success.\" (презентация)",
+      "context": null,
+      "options": [
+        "meeting",
+        "presentation",
+        "discussion",
+        "negotiation"
+      ],
+      "answer": 1,
+      "explanation": "Слово \"presentation\" означает «презентация» — публичное представление проекта или продукта: \"The presentation of the project was a great success.\" — «Презентация проекта прошла с большим успехом». \"Meeting\" — «встреча/собрание», \"discussion\" — «обсуждение», \"negotiation\" — «переговоры» — эти слова не передают значение «презентация».",
+      "needs_review": false
+    },
+    {
+      "id": "eng-027",
+      "topic": "vocabulary",
+      "question": "Выберите правильное слово: \"The ___ of the building is impressive.\" (архитектура)",
+      "context": null,
+      "options": [
+        "design",
+        "architecture",
+        "construction",
+        "infrastructure"
+      ],
+      "answer": 1,
+      "explanation": "Слово \"architecture\" означает «архитектура» — стиль и конструкция здания: \"The architecture of the building is impressive.\" — «Архитектура здания впечатляет». \"Design\" — «дизайн» (более общее понятие), \"construction\" — «строительство/конструкция», \"infrastructure\" — «инфраструктура» (совокупность объектов, а не стиль одного здания).",
+      "needs_review": false
+    },
+    {
+      "id": "eng-029",
+      "topic": "vocabulary",
+      "question": "Выберите правильное слово: \"He ___ a new job last month.\" (нашел)",
+      "context": null,
+      "options": [
+        "lost",
+        "found",
+        "started",
+        "finished"
+      ],
+      "answer": 1,
+      "explanation": "Глагол \"to find\" в прошедшем времени \"found\" означает «нашёл» — соответствует подсказке: \"He found a new job last month.\" — «Он нашёл новую работу в прошлом месяце». \"Lost\" — «потерял», \"started\" — «начал», \"finished\" — «закончил» — не подходят по значению.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-033",
+      "topic": "vocabulary",
+      "question": "Выберите правильное слово: \"The ___ of the economy is growing.\" (уровень)",
+      "context": null,
+      "options": [
+        "size",
+        "level",
+        "amount",
+        "number"
+      ],
+      "answer": 1,
+      "explanation": "Слово \"level\" означает «уровень» в значении степени, величины показателя: \"The level of the economy is growing.\" — «Уровень экономики растёт». \"Size\" — «размер», \"amount\" — «количество» (обычно для исчисляемых величин/денег), \"number\" — «число, количество» (для счётных предметов) — менее точно передают абстрактное «уровень».",
+      "needs_review": false
+    },
+    {
+      "id": "eng-035",
+      "topic": "vocabulary",
+      "question": "Выберите правильное слово: \"She ___ her studies after taking a gap year.\" (продолжила)",
+      "context": null,
+      "options": [
+        "started",
+        "quit",
+        "continued",
+        "changed"
+      ],
+      "answer": 2,
+      "explanation": "Глагол \"to continue\" означает «продолжить» — соответствует подсказке «продолжила»: \"She continued her studies after taking a gap year.\" — «Она продолжила учёбу после академического отпуска». \"Started\" — «начала» (но она уже учились раньше, значит, не «начала» заново), \"quit\" — «бросила», \"changed\" — «сменила» — не передают идею возобновления прежней деятельности.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-039",
+      "topic": "vocabulary",
+      "question": "Выберите правильное слово: \"The ___ of the company is innovative.\" (продукт)",
+      "context": null,
+      "options": [
+        "service",
+        "product",
+        "strategy",
+        "solution"
+      ],
+      "answer": 1,
+      "explanation": "Слово \"product\" означает «продукт» — то, что производит и продаёт компания: \"The product of the company is innovative.\" — «Продукт компании инновационный». \"Service\" — «услуга», \"strategy\" — «стратегия», \"solution\" — «решение» — эти слова обозначают другие аспекты деятельности компании, а не «продукт».",
+      "needs_review": false
+    },
+    {
+      "id": "eng-047",
+      "topic": "vocabulary",
+      "question": "Выберите правильное слово: \"The ___ of the project requires careful planning.\" (реализация)",
+      "context": null,
+      "options": [
+        "development",
+        "implementation",
+        "management",
+        "evaluation"
+      ],
+      "answer": 1,
+      "explanation": "Слово \"implementation\" означает «реализация, внедрение» — процесс воплощения плана в жизнь: \"The implementation of the project requires careful planning.\" — «Реализация проекта требует тщательного планирования». \"Development\" — «разработка», \"management\" — «управление», \"evaluation\" — «оценка» — это другие этапы работы над проектом, а не сама «реализация».",
+      "needs_review": false
+    },
+    {
+      "id": "eng-049",
+      "topic": "vocabulary",
+      "question": "Выберите правильное слово: \"He ___ his dream of becoming a doctor.\" (осуществил)",
+      "context": null,
+      "options": [
+        "lost",
+        "found",
+        "fulfilled",
+        "finished"
+      ],
+      "answer": 2,
+      "explanation": "Глагол \"to fulfil(l)\" в значении «осуществить, воплотить (мечту)» соответствует подсказке «осуществил»: \"He fulfilled his dream of becoming a doctor.\" — «Он осуществил свою мечту стать врачом». \"Lost\" — «потерял», \"found\" — «нашёл», \"finished\" — «закончил» — не передают значение «осуществить мечту».",
+      "needs_review": false
+    },
+    {
+      "id": "eng-053",
+      "topic": "vocabulary",
+      "question": "Выберите правильное слово: \"The ___ of unemployment is a serious problem.\" (уровень)",
+      "context": null,
+      "options": [
+        "size",
+        "rate",
+        "amount",
+        "number"
+      ],
+      "answer": 1,
+      "explanation": "Слово \"rate\" в сочетании \"unemployment rate\" означает «уровень безработицы» — это устойчивое статистическое словосочетание: \"The rate of unemployment is a serious problem.\" — «Уровень безработицы — серьёзная проблема». Слово \"level\" грамматически возможно, но именно \"rate\" — стандартный термин для показателя безработицы, инфляции и подобных величин в процентах.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-055",
+      "topic": "vocabulary",
+      "question": "Выберите правильное слово: \"She ___ her career to raise her children.\" (прервала)",
+      "context": null,
+      "options": [
+        "started",
+        "quit",
+        "interrupted",
+        "changed"
+      ],
+      "answer": 2,
+      "explanation": "Глагол \"to interrupt\" означает «прервать» — временно приостановить деятельность: \"She interrupted her career to raise her children.\" — «Она прервала карьеру, чтобы воспитывать детей» (подразумевается, что позже она может вернуться к работе). \"Started\" — «начала», \"quit\" — «бросила» (навсегда), \"changed\" — «сменила» — не передают идею временной паузы.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-059",
+      "topic": "vocabulary",
+      "question": "Выберите правильное слово: \"The ___ of the company is to develop new technologies.\" (миссия)",
+      "context": null,
+      "options": [
+        "mission",
+        "product",
+        "strategy",
+        "solution"
+      ],
+      "answer": 0,
+      "explanation": "Слово \"mission\" означает «миссия» — основное предназначение организации: \"The mission of the company is to develop new technologies.\" — «Миссия компании — разрабатывать новые технологии». \"Product\" — «продукт», \"strategy\" — «стратегия», \"solution\" — «решение» — не соответствуют значению «миссия».",
+      "needs_review": false
+    },
+    {
+      "id": "eng-067",
+      "topic": "vocabulary",
+      "question": "Выберите правильное слово: \"The ___ of the project is to increase profits.\" (цель)",
+      "context": null,
+      "options": [
+        "mission",
+        "objective",
+        "vision",
+        "strategy"
+      ],
+      "answer": 1,
+      "explanation": "Слово \"objective\" означает «цель» — конкретная измеримая задача: \"The objective of the project is to increase profits.\" — «Цель проекта — увеличить прибыль». \"Mission\" — «миссия» (общее предназначение), \"vision\" — «видение», \"strategy\" — «стратегия» (способ достижения цели, а не сама цель) — эти слова не подходят по смыслу так точно, как \"objective\".",
+      "needs_review": false
+    },
+    {
+      "id": "eng-069",
+      "topic": "vocabulary",
+      "question": "Выберите правильное слово: \"He ___ a lot of experience in his previous job.\" (получил)",
+      "context": null,
+      "options": [
+        "lost",
+        "gained",
+        "started",
+        "finished"
+      ],
+      "answer": 1,
+      "explanation": "Глагол \"to gain\" означает «получить, приобрести (опыт, знания)» — соответствует подсказке «получил»: \"He gained a lot of experience in his previous job.\" — «Он получил много опыта на прошлой работе». \"Lost\" — «потерял», \"started\" — «начал», \"finished\" — «закончил» — не передают значение «приобрести опыт».",
+      "needs_review": false
+    },
+    {
+      "id": "eng-004",
+      "topic": "translation_feelings_phrases",
+      "question": "Переведите: \"Он сожалеет о своем решении\".",
+      "context": null,
+      "options": [
+        "He regrets his decision.",
+        "He is happy about his decision.",
+        "He is proud of his decision.",
+        "He doesn't care about his decision."
+      ],
+      "answer": 0,
+      "explanation": "Глагол \"to regret\" означает «сожалеть, раскаиваться»: \"He regrets his decision.\" — «Он сожалеет о своём решении». Остальные варианты передают противоположные или нейтральные эмоции: \"is happy about\" — «рад», \"is proud of\" — «горд», \"doesn't care about\" — «ему всё равно».",
+      "needs_review": false
+    },
+    {
+      "id": "eng-006",
+      "topic": "translation_feelings_phrases",
+      "question": "Как сказать по-английски: \"Я интересуюсь изучением культур разных стран\"?",
+      "context": null,
+      "options": [
+        "I am interested in playing sports.",
+        "I am interested in studying cultures of different countries.",
+        "I am interested in watching movies.",
+        "I am interested in reading books."
+      ],
+      "answer": 1,
+      "explanation": "Конструкция \"to be interested in + V-ing\" означает «интересоваться чем-либо» (после предлога \"in\" глагол ставится в форме герундия -ing): \"I am interested in studying cultures of different countries.\" — «Я интересуюсь изучением культур разных стран». Остальные варианты описывают другие интересы (спорт, фильмы, книги), не связанные с культурами разных стран.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-010",
+      "topic": "translation_feelings_phrases",
+      "question": "Переведите: \"Какие у тебя планы на будущее?\"",
+      "context": null,
+      "options": [
+        "What did you do yesterday?",
+        "What are your plans for the future?",
+        "What are you doing now?",
+        "What will you do tomorrow?"
+      ],
+      "answer": 1,
+      "explanation": "Вопрос «Какие у тебя планы на будущее?» переводится как \"What are your plans for the future?\", где \"plans for the future\" — устойчивое сочетание «планы на будущее». Остальные варианты относятся к прошлому (\"What did you do yesterday?\") или настоящему моменту (\"What are you doing now?\"), а не к будущим планам.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-012",
+      "topic": "translation_feelings_phrases",
+      "question": "Как сказать по-английски: \"Я не люблю говорить о политике\"?",
+      "context": null,
+      "options": [
+        "I don't like to talk about politics.",
+        "I like to talk about politics.",
+        "I love to talk about politics.",
+        "I sometimes talk about politics."
+      ],
+      "answer": 0,
+      "explanation": "«Я не люблю + инфинитив» переводится как \"I don't like to + V\" (отрицательная форма Present Simple от \"like\"): \"I don't like to talk about politics.\" — «Я не люблю говорить о политике». Остальные варианты не содержат отрицания или используют другой глагол чувства (\"love\", \"sometimes\"), что меняет смысл на противоположный или нейтральный.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-016",
+      "topic": "translation_feelings_phrases",
+      "question": "Переведите: \"Какое твое мнение по этому вопросу?\"",
+      "context": null,
+      "options": [
+        "What is your favourite book?",
+        "What is your opinion on this issue?",
+        "What is your hobby?",
+        "What is your phone number?"
+      ],
+      "answer": 1,
+      "explanation": "Вопрос «Какое твоё мнение по этому вопросу?» переводится как \"What is your opinion on this issue?\", где \"opinion on\" — устойчивое сочетание «мнение по поводу/о чём-либо». Остальные варианты спрашивают о книге, хобби или номере телефона — это не «мнение по вопросу».",
+      "needs_review": false
+    },
+    {
+      "id": "eng-018",
+      "topic": "translation_feelings_phrases",
+      "question": "Как сказать по-английски: \"Я хочу пойти на конференцию\"?",
+      "context": null,
+      "options": [
+        "I want to go to the cinema.",
+        "I want to go to the conference.",
+        "I want to go to the beach.",
+        "I want to go to the park."
+      ],
+      "answer": 1,
+      "explanation": "«Я хочу пойти на конференцию» переводится как \"I want to go to the conference\", где \"conference\" — «конференция». Остальные варианты называют другие места (кинотеатр, пляж, парк), не соответствующие слову «конференция» в исходном предложении.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-024",
+      "topic": "translation_feelings_phrases",
+      "question": "Переведите: \"Он гордится своими достижениями\".",
+      "context": null,
+      "options": [
+        "He regrets his achievements.",
+        "He is proud of his achievements.",
+        "He is ashamed of his achievements.",
+        "He doesn't care about his achievements."
+      ],
+      "answer": 1,
+      "explanation": "Конструкция \"to be proud of\" означает «гордиться чем-либо»: \"He is proud of his achievements.\" — «Он гордится своими достижениями». \"Regrets\" — «сожалеет», \"is ashamed of\" — «стыдится», \"doesn't care about\" — «ему всё равно» — эти варианты передают другие, противоположные или нейтральные чувства.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-026",
+      "topic": "translation_feelings_phrases",
+      "question": "Как сказать по-английски: \"Я мечтаю о путешествии по всему миру\"?",
+      "context": null,
+      "options": [
+        "I dream of becoming a doctor.",
+        "I dream of travelling around the world.",
+        "I dream of buying a new car.",
+        "I dream of living in a big house."
+      ],
+      "answer": 1,
+      "explanation": "Конструкция \"to dream of + V-ing\" означает «мечтать о чём-либо» (после предлога \"of\" глагол ставится в форме герундия): \"I dream of travelling around the world.\" — «Я мечтаю о путешествии по всему миру». Слово \"travelling\" точно передаёт «путешествие», а \"around the world\" — «по всему миру».",
+      "needs_review": false
+    },
+    {
+      "id": "eng-030",
+      "topic": "translation_feelings_phrases",
+      "question": "Переведите: \"Какие у тебя увлечения?\"",
+      "context": null,
+      "options": [
+        "What is your job?",
+        "Where do you live?",
+        "What are your hobbies?",
+        "What is your name?"
+      ],
+      "answer": 2,
+      "explanation": "Вопрос «Какие у тебя увлечения?» переводится как \"What are your hobbies?\", где \"hobbies\" — «увлечения, хобби» (множественное число от \"hobby\"). Остальные варианты спрашивают о профессии, месте проживания или имени — это другие темы для разговора.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-032",
+      "topic": "translation_feelings_phrases",
+      "question": "Как сказать по-английски: \"Я не люблю рисковать\"?",
+      "context": null,
+      "options": [
+        "I don't like to take risks.",
+        "I like to take risks.",
+        "I love to take risks.",
+        "I sometimes take risks."
+      ],
+      "answer": 0,
+      "explanation": "«Я не люблю + инфинитив» переводится как \"I don't like to + V\": \"I don't like to take risks.\" — «Я не люблю рисковать», где \"to take risks\" — устойчивое выражение «рисковать, идти на риск». Остальные варианты не содержат отрицания или меняют интенсивность чувства (\"love\", \"sometimes\"), что не соответствует «не люблю».",
+      "needs_review": false
+    },
+    {
+      "id": "eng-036",
+      "topic": "translation_feelings_phrases",
+      "question": "Переведите: \"Какая твоя цель в жизни?\"",
+      "context": null,
+      "options": [
+        "What is your favourite book?",
+        "What is your opinion on this issue?",
+        "What is your hobby?",
+        "What is your goal in life?"
+      ],
+      "answer": 3,
+      "explanation": "Вопрос «Какая твоя цель в жизни?» переводится как \"What is your goal in life?\", где \"goal in life\" — устойчивое сочетание «цель в жизни». Остальные варианты спрашивают о книге, мнении или хобби — это другие вопросы, не про жизненную цель.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-038",
+      "topic": "translation_feelings_phrases",
+      "question": "Как сказать по-английски: \"Я хочу пойти на концерт\"?",
+      "context": null,
+      "options": [
+        "I want to go to the cinema.",
+        "I want to go to the theatre.",
+        "I want to go to the beach.",
+        "I want to go to the concert."
+      ],
+      "answer": 3,
+      "explanation": "«Я хочу пойти на концерт» переводится как \"I want to go to the concert\", где \"concert\" — «концерт». Остальные варианты называют другие места (кино, театр, пляж), не соответствующие слову «концерт» в исходном предложении.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-044",
+      "topic": "translation_feelings_phrases",
+      "question": "Переведите: \"Она разочарована результатами\".",
+      "context": null,
+      "options": [
+        "She is happy with the results.",
+        "She is disappointed with the results.",
+        "She is satisfied with the results.",
+        "She doesn't care about the results."
+      ],
+      "answer": 1,
+      "explanation": "Конструкция \"to be disappointed with\" означает «быть разочарованным чем-либо»: \"She is disappointed with the results.\" — «Она разочарована результатами». \"Happy with\" — «довольна», \"satisfied with\" — «удовлетворена», \"doesn't care about\" — «ей всё равно» — эти варианты передают другие, противоположные или нейтральные чувства.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-046",
+      "topic": "translation_feelings_phrases",
+      "question": "Как сказать по-английски: \"Я мечтаю о создании собственного бизнеса\"?",
+      "context": null,
+      "options": [
+        "I dream of becoming a doctor.",
+        "I dream of travelling around the world.",
+        "I dream of starting my own business.",
+        "I dream of living in a big house."
+      ],
+      "answer": 2,
+      "explanation": "Конструкция \"to dream of + V-ing\" означает «мечтать о чём-либо»: \"I dream of starting my own business.\" — «Я мечтаю о создании собственного бизнеса», где \"starting my own business\" — «создание/открытие собственного бизнеса». Остальные варианты описывают другие мечты (стать врачом, путешествовать, жить в большом доме).",
+      "needs_review": false
+    },
+    {
+      "id": "eng-050",
+      "topic": "translation_feelings_phrases",
+      "question": "Переведите: \"Какие твои сильные стороны?\"",
+      "context": null,
+      "options": [
+        "What are your weaknesses?",
+        "What are your hobbies?",
+        "What are your strengths?",
+        "What is your job?"
+      ],
+      "answer": 2,
+      "explanation": "Вопрос «Какие твои сильные стороны?» переводится как \"What are your strengths?\", где \"strengths\" — «сильные стороны, достоинства» (от прилагательного \"strong\" — «сильный»). Слово \"weaknesses\" (вариант А), наоборот, означает «слабые стороны» — это противоположное понятие.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-052",
+      "topic": "translation_feelings_phrases",
+      "question": "Как сказать по-английски: \"Я не люблю опаздывать\"?",
+      "context": null,
+      "options": [
+        "I don't like to be late.",
+        "I like to be late.",
+        "I love to be late.",
+        "I sometimes be late."
+      ],
+      "answer": 0,
+      "explanation": "«Я не люблю + инфинитив» переводится как \"I don't like to + V\": \"I don't like to be late.\" — «Я не люблю опаздывать», где \"to be late\" — «опаздывать, быть поздно». Вариант Г (\"I sometimes be late\") грамматически некорректен (после \"sometimes\" нужна спрягаемая форма глагола \"to be\" — \"am late\"), остальные варианты не содержат нужного отрицания.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-056",
+      "topic": "translation_feelings_phrases",
+      "question": "Переведите: \"Какая твоя самая большая мечта?\"",
+      "context": null,
+      "options": [
+        "What is your favourite book?",
+        "What is your opinion on this issue?",
+        "What is your hobby?",
+        "What is your biggest dream?"
+      ],
+      "answer": 3,
+      "explanation": "Вопрос «Какая твоя самая большая мечта?» переводится как \"What is your biggest dream?\", где \"biggest\" — превосходная степень прилагательного \"big\" («самый большой»), а \"dream\" — «мечта». Остальные варианты спрашивают о книге, мнении или хобби — это другие темы.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-058",
+      "topic": "translation_feelings_phrases",
+      "question": "Как сказать по-английски: \"Я хочу пойти в музей\"?",
+      "context": null,
+      "options": [
+        "I want to go to the cinema.",
+        "I want to go to the theatre.",
+        "I want to go to the museum.",
+        "I want to go to the park."
+      ],
+      "answer": 2,
+      "explanation": "«Я хочу пойти в музей» переводится как \"I want to go to the museum\", где \"museum\" — «музей». Остальные варианты называют другие места (кино, театр, парк), не соответствующие слову «музей» в исходном предложении.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-064",
+      "topic": "translation_feelings_phrases",
+      "question": "Переведите: \"Он доволен своими успехами\".",
+      "context": null,
+      "options": [
+        "He is disappointed with his successes.",
+        "He is satisfied with his successes.",
+        "He is ashamed of his successes.",
+        "He doesn't care about his successes."
+      ],
+      "answer": 1,
+      "explanation": "Прилагательное \"satisfied\" в сочетании \"to be satisfied with\" означает «быть довольным чем-либо»: \"He is satisfied with his successes.\" — «Он доволен своими успехами». \"Disappointed\" — «разочарован», \"ashamed\" — «стыдится», \"doesn't care\" — «ему всё равно» — эти варианты передают другие, противоположные или нейтральные чувства.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-066",
+      "topic": "translation_feelings_phrases",
+      "question": "Как сказать по-английски: \"Я мечтаю о том, чтобы сделать мир лучше\"?",
+      "context": null,
+      "options": [
+        "I dream of becoming a doctor.",
+        "I dream of travelling around the world.",
+        "I dream of starting my own business.",
+        "I dream of making the world a better place."
+      ],
+      "answer": 3,
+      "explanation": "Конструкция \"to dream of + V-ing\" означает «мечтать о чём-либо»: \"I dream of making the world a better place.\" — «Я мечтаю о том, чтобы сделать мир лучше», где \"making the world a better place\" — устойчивое выражение «сделать мир лучше». Остальные варианты описывают другие мечты (стать врачом, путешествовать, открыть бизнес).",
+      "needs_review": false
+    },
+    {
+      "id": "eng-070",
+      "topic": "translation_feelings_phrases",
+      "question": "Переведите: \"Какие твои слабые стороны?\"",
+      "context": null,
+      "options": [
+        "What are your weaknesses?",
+        "What are your hobbies?",
+        "What are your strengths?",
+        "What is your job?"
+      ],
+      "answer": 0,
+      "explanation": "Вопрос «Какие твои слабые стороны?» переводится как \"What are your weaknesses?\", где \"weaknesses\" — «слабые стороны, недостатки» (от прилагательного \"weak\" — «слабый»). Слово \"strengths\" (вариант В), наоборот, означает «сильные стороны» — это противоположное понятие.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-008",
+      "topic": "translation_professions",
+      "question": "Переведите: \"Она работает над своей диссертацией\".",
+      "context": null,
+      "options": [
+        "She is working on her presentation.",
+        "She is working on her dissertation.",
+        "She is working on her homework.",
+        "She is working on her project."
+      ],
+      "answer": 1,
+      "explanation": "«Диссертация» переводится как \"dissertation\": \"She is working on her dissertation.\" — «Она работает над своей диссертацией». \"Presentation\" — «презентация», \"homework\" — «домашнее задание», \"project\" — «проект» — это другие виды работ, не соответствующие слову «диссертация».",
+      "needs_review": false
+    },
+    {
+      "id": "eng-014",
+      "topic": "translation_professions",
+      "question": "Переведите: \"Он работает в международной компании\".",
+      "context": null,
+      "options": [
+        "He works in a small company.",
+        "He works in an international company.",
+        "He works in a local company.",
+        "He works in a national company."
+      ],
+      "answer": 1,
+      "explanation": "«Международная компания» переводится как \"an international company\": \"He works in an international company.\" — «Он работает в международной компании». \"Small\" — «маленькая», \"local\" — «местная», \"national\" — «национальная» — эти прилагательные не передают значение «международная».",
+      "needs_review": false
+    },
+    {
+      "id": "eng-020",
+      "topic": "translation_professions",
+      "question": "Переведите: \"Она работает учителем\".",
+      "context": null,
+      "options": [
+        "She works as a teacher.",
+        "She works as a doctor.",
+        "She works as a lawyer.",
+        "She works as an engineer."
+      ],
+      "answer": 0,
+      "explanation": "«Учитель» переводится как \"teacher\": \"She works as a teacher.\" — «Она работает учителем». Конструкция \"to work as a/an + профессия\" используется для обозначения должности/профессии человека. Остальные варианты называют другие профессии (врач, юрист, инженер).",
+      "needs_review": false
+    },
+    {
+      "id": "eng-028",
+      "topic": "translation_professions",
+      "question": "Переведите: \"Она занимается научными исследованиями\".",
+      "context": null,
+      "options": [
+        "She is doing housework.",
+        "She is doing scientific research.",
+        "She is doing her homework.",
+        "She is doing sports."
+      ],
+      "answer": 1,
+      "explanation": "«Научные исследования» переводятся как \"scientific research\": \"She is doing scientific research.\" — «Она занимается научными исследованиями». \"Housework\" — «домашняя работа», \"homework\" — «домашнее задание», \"sports\" — «спорт» — это другие виды деятельности.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-034",
+      "topic": "translation_professions",
+      "question": "Переведите: \"Он работает волонтером в приюте для животных\".",
+      "context": null,
+      "options": [
+        "He works as a teacher.",
+        "He volunteers at an animal shelter.",
+        "He works as a doctor.",
+        "He works as a lawyer."
+      ],
+      "answer": 1,
+      "explanation": "«Работает волонтёром в приюте для животных» переводится как \"volunteers at an animal shelter\", где глагол \"to volunteer\" — «работать волонтёром, заниматься волонтёрством», а \"animal shelter\" — «приют для животных». Остальные варианты называют другие профессии (учитель, врач, юрист), не связанные с волонтёрством.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-040",
+      "topic": "translation_professions",
+      "question": "Переведите: \"Она работает врачом\".",
+      "context": null,
+      "options": [
+        "She works as a teacher.",
+        "She works as a doctor.",
+        "She works as a lawyer.",
+        "She works as an engineer."
+      ],
+      "answer": 1,
+      "explanation": "«Врач» переводится как \"doctor\": \"She works as a doctor.\" — «Она работает врачом». Конструкция \"to work as a/an + профессия\" используется для обозначения профессии. Остальные варианты называют другие профессии (учитель, юрист, инженер).",
+      "needs_review": false
+    },
+    {
+      "id": "eng-048",
+      "topic": "translation_professions",
+      "question": "Переведите: \"Она занимается благотворительностью\".",
+      "context": null,
+      "options": [
+        "She is doing housework.",
+        "She is doing scientific research.",
+        "She is doing her homework.",
+        "She is doing charity work."
+      ],
+      "answer": 3,
+      "explanation": "«Благотворительность» переводится как \"charity work\": \"She is doing charity work.\" — «Она занимается благотворительностью». \"Housework\" — «домашняя работа», \"scientific research\" — «научные исследования», \"homework\" — «домашнее задание» — это другие виды деятельности, не связанные с благотворительностью.",
+      "needs_review": false
+    },
+    {
+      "id": "eng-054",
+      "topic": "translation_professions",
+      "question": "Переведите: \"Он работает журналистом в газете\".",
+      "context": null,
+      "options": [
+        "He works as a teacher.",
+        "He volunteers at an animal shelter.",
+        "He works as a doctor.",
+        "He works as a journalist for a newspaper."
+      ],
+      "answer": 3,
+      "explanation": "«Работает журналистом в газете» переводится как \"works as a journalist for a newspaper\", где \"journalist\" — «журналист», а \"for a newspaper\" — «для газеты/в газете». Остальные варианты называют другие профессии и виды деятельности (учитель, волонтёр, врач), не соответствующие «журналисту в газете».",
+      "needs_review": false
+    },
+    {
+      "id": "eng-060",
+      "topic": "translation_professions",
+      "question": "Переведите: \"Она работает юристом\".",
+      "context": null,
+      "options": [
+        "She works as a teacher.",
+        "She works as a doctor.",
+        "She works as a lawyer.",
+        "She works as an engineer."
+      ],
+      "answer": 2,
+      "explanation": "«Юрист» переводится как \"lawyer\": \"She works as a lawyer.\" — «Она работает юристом». Конструкция \"to work as a/an + профессия\" используется для обозначения профессии. Остальные варианты называют другие профессии (учитель, врач, инженер).",
+      "needs_review": false
+    },
+    {
+      "id": "eng-068",
+      "topic": "translation_professions",
+      "question": "Переведите: \"Она занимается спортом\".",
+      "context": null,
+      "options": [
+        "She is doing housework.",
+        "She is doing scientific research.",
+        "She is doing sports.",
+        "She is doing charity work."
+      ],
+      "answer": 2,
+      "explanation": "«Заниматься спортом» переводится как \"to do sports\": \"She is doing sports.\" — «Она занимается спортом». \"Housework\" — «домашняя работа», \"scientific research\" — «научные исследования», \"charity work\" — «благотворительность» — это другие виды деятельности, не связанные со спортом.",
+      "needs_review": false
+    }
+  ]
+}

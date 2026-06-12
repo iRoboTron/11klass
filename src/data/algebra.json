@@ -1,0 +1,1092 @@
+{
+  "subject_id": "algebra",
+  "subject": "Алгебра",
+  "icon": "➗",
+  "source": "docs/16_алгебра_тест.pdf",
+  "topics": [
+    {
+      "id": "powers_logs",
+      "title": "Степени, корни и логарифмы"
+    },
+    {
+      "id": "equations",
+      "title": "Уравнения, неравенства и системы"
+    },
+    {
+      "id": "trigonometry",
+      "title": "Тригонометрия"
+    },
+    {
+      "id": "functions",
+      "title": "Функции и их свойства"
+    },
+    {
+      "id": "derivative",
+      "title": "Производная и её применение"
+    },
+    {
+      "id": "limits_integrals",
+      "title": "Пределы и интегралы"
+    }
+  ],
+  "questions": [
+    {
+      "id": "alg-001",
+      "topic": "powers_logs",
+      "question": "Найдите значение выражения $\\sqrt[5]{3^{10}\\cdot32}-\\dfrac{\\sqrt[3]{48}}{\\sqrt[3]{2}\\cdot\\sqrt[3]{3}}$.",
+      "context": null,
+      "options": [
+        "$16$",
+        "$12$",
+        "$6$",
+        "$24$"
+      ],
+      "answer": 0,
+      "explanation": "Первый корень: $32=2^5$, поэтому $\\sqrt[5]{3^{10}\\cdot2^5}=3^2\\cdot2=18$. Второй: по свойству корней $\\dfrac{\\sqrt[3]{48}}{\\sqrt[3]{2}\\cdot\\sqrt[3]{3}}=\\sqrt[3]{\\dfrac{48}{6}}=\\sqrt[3]{8}=2$. Итог: $18-2=16$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-002",
+      "topic": "powers_logs",
+      "question": "Найдите значение выражения $25^{\\frac{3}{2}}\\cdot25^{-1}+\\left(5^3\\right)^{\\frac{2}{3}}:5^3-48^{\\frac{2}{3}}:6^{\\frac{2}{3}}$.",
+      "context": null,
+      "options": [
+        "$0$",
+        "$1{,}2$",
+        "$2$",
+        "$-1{,}2$"
+      ],
+      "answer": 1,
+      "explanation": "Считаем по частям: $25^{3/2}\\cdot25^{-1}=125\\cdot\\frac{1}{25}=5$; $\\left(5^3\\right)^{2/3}:5^3=5^2:5^3=\\frac{25}{125}=0{,}2$; $48^{2/3}:6^{2/3}=\\left(\\frac{48}{6}\\right)^{2/3}=8^{2/3}=4$. Итог: $5+0{,}2-4=1{,}2$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-003",
+      "topic": "powers_logs",
+      "question": "Укажите значение выражения $\\log_4 84+\\log_4(21)^{-1}$.",
+      "context": null,
+      "options": [
+        "$\\log_4 3$",
+        "$1$",
+        "$2$",
+        "$0$"
+      ],
+      "answer": 1,
+      "explanation": "Поскольку $\\log_4(21)^{-1}=-\\log_4 21$, получаем $\\log_4 84-\\log_4 21=\\log_4\\dfrac{84}{21}=\\log_4 4=1$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-019",
+      "topic": "powers_logs",
+      "question": "Найдите значение выражения $\\log_2 240-\\log_2 3{,}75$.",
+      "context": null,
+      "options": [
+        "$4$",
+        "$8$",
+        "$16$",
+        "$6$"
+      ],
+      "answer": 3,
+      "explanation": "По свойству разности логарифмов $\\log_2 240-\\log_2 3{,}75=\\log_2\\dfrac{240}{3{,}75}=\\log_2 64=6$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-021",
+      "topic": "powers_logs",
+      "question": "Упростите выражение $2^{2x}\\cdot5^x+20^x-2^{x+1}\\cdot10^x$.",
+      "context": null,
+      "options": [
+        "$3\\cdot20^x$",
+        "$4\\cdot20^x$",
+        "$20^x$",
+        "$0$",
+        "$10^{2x}$"
+      ],
+      "answer": 3,
+      "explanation": "Преобразуем: $2^{2x}\\cdot5^x=4^x\\cdot5^x=20^x$, а $2^{x+1}\\cdot10^x=2\\cdot2^x\\cdot10^x=2\\cdot20^x$. Тогда $20^x+20^x-2\\cdot20^x=0$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-006",
+      "topic": "equations",
+      "question": "Найдите корни уравнения $x+1=\\sqrt{7x+25}$.",
+      "context": null,
+      "options": [
+        "$-8$ и $3$",
+        "$-3$ и $8$",
+        "$-3$",
+        "$8$"
+      ],
+      "answer": 3,
+      "explanation": "Возведём в квадрат: $x^2+2x+1=7x+25$, то есть $x^2-5x-24=0$, откуда $x=8$ или $x=-3$. Корень иррационального уравнения должен давать неотрицательную левую часть и совпадать при подстановке. При $x=8$: $9=\\sqrt{81}=9$ — верно; при $x=-3$: $-2\\neq\\sqrt4=2$ — не подходит. Ответ: $x=8$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-005",
+      "topic": "equations",
+      "question": "Найдите сумму корней уравнения $x^3-3x^2-4x+12=0$.",
+      "context": null,
+      "options": [
+        "$-3$",
+        "$7$",
+        "$-7$",
+        "$3$"
+      ],
+      "answer": 3,
+      "explanation": "По теореме Виета для кубического уравнения $x^3+px^2+qx+r=0$ сумма корней равна $-p$. Здесь $p=-3$, поэтому сумма корней равна $3$. (Проверка: корни $-2,\\,2,\\,3$, их сумма $=3$.)",
+      "needs_review": false
+    },
+    {
+      "id": "alg-009b",
+      "topic": "equations",
+      "question": "Найдите сумму корней уравнения $x^2-4x+|x-3|+3=0$.",
+      "context": null,
+      "options": [
+        "$3$",
+        "$2$",
+        "$5$",
+        "$-1$"
+      ],
+      "answer": 2,
+      "explanation": "Раскрываем модуль. При $x\\ge3$: $x^2-3x=0$, корни $0$ и $3$, подходит только $x=3$. При $x<3$: $x^2-5x+6=0$, корни $2$ и $3$, подходит только $x=2$. Корни уравнения — $2$ и $3$, их сумма равна $5$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-007",
+      "topic": "equations",
+      "question": "Укажите промежуток, которому принадлежит корень уравнения $5^x\\cdot5^{x+5}=1$.",
+      "context": null,
+      "options": [
+        "$[-4;-2]$",
+        "$(-2;0)$",
+        "$[0;2]$",
+        "$(2;4)$"
+      ],
+      "answer": 0,
+      "explanation": "Сложим показатели: $5^{2x+5}=1=5^0$, значит $2x+5=0$, откуда $x=-2{,}5$. Это число попадает в промежуток $[-4;-2]$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-008b",
+      "topic": "equations",
+      "question": "Укажите промежуток, которому принадлежит корень уравнения $\\log_2(x-1)^3=6$.",
+      "context": null,
+      "options": [
+        "$(0;6)$",
+        "$[-6;0)$",
+        "$[18;26]$",
+        "$(26;30)$"
+      ],
+      "answer": 0,
+      "explanation": "По определению логарифма $(x-1)^3=2^6=64$, значит $x-1=4$ и $x=5$. Число $5$ принадлежит промежутку $(0;6)$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-010b",
+      "topic": "equations",
+      "question": "При каком значении параметра $a$ уравнение $ax^2-x+3=0$ имеет один корень?",
+      "context": null,
+      "options": [
+        "$\\dfrac{1}{12}$",
+        "$-\\dfrac{1}{12}$",
+        "$\\dfrac{1}{3}$",
+        "$-1$"
+      ],
+      "answer": 0,
+      "explanation": "Квадратное уравнение имеет ровно один корень, когда дискриминант равен нулю: $D=(-1)^2-4\\cdot a\\cdot3=1-12a=0$, откуда $a=\\dfrac{1}{12}$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-011b",
+      "topic": "equations",
+      "question": "Сколько корней имеет уравнение $\\dfrac{2x-4}{x-6}\\cdot\\log_5(x-5)=0$?",
+      "context": null,
+      "options": [
+        "$1$",
+        "$2$",
+        "$3$",
+        "ни одного"
+      ],
+      "answer": 3,
+      "explanation": "Область определения: $x>5$ (под логарифмом) и $x\\neq6$. Произведение равно нулю, если $2x-4=0$ ($x=2$ — не в области) или $\\log_5(x-5)=0$, то есть $x-5=1$, $x=6$ — но это исключено знаменателем. Подходящих корней нет.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-012b",
+      "topic": "equations",
+      "question": "Пусть $(x_0;y_0)$ — решение системы уравнений $\\begin{cases}\\log_4 x+\\log_2 y=5,\\\\ \\log_2 x+\\log_4 y=4.\\end{cases}$ Найдите разность $x_0-y_0$.",
+      "context": null,
+      "options": [
+        "$8$",
+        "$-12$",
+        "$-8$",
+        "$12$"
+      ],
+      "answer": 1,
+      "explanation": "Обозначим $a=\\log_2 x$, $b=\\log_2 y$; тогда $\\log_4 x=\\frac a2$, $\\log_4 y=\\frac b2$. Система: $\\frac a2+b=5$ и $a+\\frac b2=4$. Решая, получаем $a=2$, $b=4$, то есть $x_0=4$, $y_0=16$. Разность $x_0-y_0=4-16=-12$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-053",
+      "topic": "equations",
+      "question": "Найдите корень уравнения $5^{9+x}=125$.",
+      "context": null,
+      "options": [
+        "$-6$",
+        "$6$",
+        "$-3$",
+        "$3$"
+      ],
+      "answer": 0,
+      "explanation": "Запишем $125=5^3$. Из равенства оснований показатели равны: $9+x=3$, откуда $x=-6$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-057",
+      "topic": "equations",
+      "question": "Решите уравнение $\\log_9(9x)\\cdot\\log_x\\sqrt3=\\log_{1/4}\\sqrt2$.",
+      "context": null,
+      "options": [
+        "$9$",
+        "$\\sqrt3$",
+        "$\\dfrac{1}{9}$",
+        "$\\dfrac{1}{3}$",
+        "$3$"
+      ],
+      "answer": 3,
+      "explanation": "Правая часть: $\\log_{1/4}\\sqrt2=\\dfrac{\\frac12\\ln2}{-2\\ln2}=-\\dfrac14$. Введём $t=\\log_3 x$. Тогда $\\log_9(9x)=1+\\frac t2$, а $\\log_x\\sqrt3=\\dfrac{1}{2t}$. Уравнение: $\\left(1+\\frac t2\\right)\\cdot\\dfrac{1}{2t}=-\\dfrac14$, то есть $\\dfrac{1}{2t}+\\dfrac14=-\\dfrac14$, откуда $t=-1$, $\\log_3 x=-1$, $x=\\dfrac13$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-058",
+      "topic": "equations",
+      "question": "Решите неравенство $\\lg(2x^2+4x+10)>\\lg(x^2-4x+3)$.",
+      "context": null,
+      "options": [
+        "$(-\\infty;-7)$",
+        "$(-1;1)$",
+        "$(3;+\\infty)$",
+        "$(-\\infty;-7)\\cup(-1;1)\\cup(3;+\\infty)$",
+        "$(-1;1)\\cup(3;+\\infty)$"
+      ],
+      "answer": 3,
+      "explanation": "Логарифм возрастает, поэтому при выполнении области определения неравенство равносильно $2x^2+4x+10>x^2-4x+3$, то есть $x^2+8x+7>0$, откуда $x<-7$ или $x>-1$. Область определения задаёт правый аргумент: $x^2-4x+3>0$, то есть $x<1$ или $x>3$. Пересечение даёт $(-\\infty;-7)\\cup(-1;1)\\cup(3;+\\infty)$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-059",
+      "topic": "equations",
+      "question": "Решите уравнение $\\sqrt{5^x}\\cdot\\sqrt{2^x}=\\lg 10^{10}$.",
+      "context": null,
+      "options": [
+        "$0$",
+        "$2$",
+        "$1$",
+        "$-1$",
+        "$-2$"
+      ],
+      "answer": 1,
+      "explanation": "Правая часть: $\\lg10^{10}=10$. Левая: $\\sqrt{5^x}\\cdot\\sqrt{2^x}=\\sqrt{10^x}=10^{x/2}$. Получаем $10^{x/2}=10^1$, откуда $\\frac x2=1$ и $x=2$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-062",
+      "topic": "equations",
+      "question": "При делении числа $434$ на части обратно пропорционально числам $2;\\,3;\\,5$ получается большее число, равное:",
+      "context": null,
+      "options": [
+        "$215$",
+        "$140$",
+        "$200$",
+        "$210$"
+      ],
+      "answer": 3,
+      "explanation": "Обратная пропорциональность означает доли $\\frac12:\\frac13:\\frac15$. Приведём к общему знаменателю $30$: получаем $15:10:6$, сумма частей $=31$. Наибольшая часть соответствует доле $15$: $434\\cdot\\dfrac{15}{31}=14\\cdot15=210$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-063",
+      "topic": "equations",
+      "question": "Решите уравнение $\\log_2\\!\\left(\\dfrac{3x-5}{4}\\right)=0$.",
+      "context": null,
+      "options": [
+        "$3$",
+        "$4$",
+        "$0$",
+        "$-2$"
+      ],
+      "answer": 0,
+      "explanation": "По определению логарифма $\\dfrac{3x-5}{4}=2^0=1$, значит $3x-5=4$, откуда $x=3$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-067",
+      "topic": "equations",
+      "question": "Решите систему уравнений $\\begin{cases}\\log_{1/2}(x+y)=-3,\\\\ \\log_3(x+2y)=1.\\end{cases}$",
+      "context": null,
+      "options": [
+        "$(13;-5)$",
+        "$(-13;5)$",
+        "нет решения",
+        "$(0;-9)$",
+        "$(-9;0)$"
+      ],
+      "answer": 0,
+      "explanation": "Из первого уравнения $x+y=\\left(\\frac12\\right)^{-3}=8$; из второго $x+2y=3^1=3$. Вычитая первое из второго, получаем $y=-5$, тогда $x=8-(-5)=13$. Решение $(13;-5)$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-004",
+      "topic": "trigonometry",
+      "question": "Вычислите $\\sin(-690^\\circ)$.",
+      "context": null,
+      "options": [
+        "$-\\dfrac{\\sqrt3}{2}$",
+        "$\\dfrac{\\sqrt3}{2}$",
+        "$-\\dfrac{1}{2}$",
+        "$\\dfrac{1}{2}$"
+      ],
+      "answer": 3,
+      "explanation": "Синус — нечётная функция и имеет период $360^\\circ$: $\\sin(-690^\\circ)=-\\sin690^\\circ=-\\sin(690^\\circ-720^\\circ)=-\\sin(-30^\\circ)=\\sin30^\\circ=\\dfrac12$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-015b",
+      "topic": "trigonometry",
+      "question": "Найдите все корни уравнения $\\tan x=1$, принадлежащие промежутку $[-\\pi;2\\pi]$.",
+      "context": null,
+      "options": [
+        "$-\\dfrac{3\\pi}{4};\\ \\dfrac{\\pi}{4};\\ \\dfrac{5\\pi}{4}$",
+        "$\\dfrac{\\pi}{4};\\ \\dfrac{3\\pi}{4};\\ \\dfrac{5\\pi}{4}$",
+        "$\\dfrac{\\pi}{4};\\ \\dfrac{5\\pi}{4}$",
+        "$\\dfrac{3\\pi}{4};\\ \\dfrac{5\\pi}{4};\\ \\dfrac{7\\pi}{4}$"
+      ],
+      "answer": 0,
+      "explanation": "Общее решение уравнения $\\tan x=1$: $x=\\dfrac{\\pi}{4}+\\pi n$. На промежутке $[-\\pi;2\\pi]$ это $-\\dfrac{3\\pi}{4}$, $\\dfrac{\\pi}{4}$ и $\\dfrac{5\\pi}{4}$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-017b",
+      "topic": "trigonometry",
+      "question": "Выберите верное неравенство:",
+      "context": null,
+      "options": [
+        "$\\tan\\left(-\\dfrac{\\pi}{4}\\right)<\\tan\\left(-\\dfrac{\\pi}{3}\\right)$",
+        "$\\tan\\dfrac{3\\pi}{4}<\\tan\\dfrac{5\\pi}{4}$",
+        "$\\tan\\dfrac{\\pi}{3}>\\tan\\dfrac{4\\pi}{3}$",
+        "$\\tan\\dfrac{7\\pi}{6}<\\tan\\dfrac{5\\pi}{6}$"
+      ],
+      "answer": 0,
+      "explanation": "Проверяем значения: $\\tan\\frac{3\\pi}{4}=-1$, $\\tan\\frac{5\\pi}{4}=1$, и $-1<1$ — верно. В первом неравенстве $\\tan(-\\frac\\pi4)=-1>-\\sqrt3=\\tan(-\\frac\\pi3)$, неверно. В третьем $\\tan\\frac\\pi3=\\sqrt3=\\tan\\frac{4\\pi}{3}$, неверно. В четвёртом $\\tan\\frac{7\\pi}{6}=\\frac{1}{\\sqrt3}>-\\frac{1}{\\sqrt3}=\\tan\\frac{5\\pi}{6}$, неверно. ⚠ Ответ исправлен по официальному ключу аттестации — формулировка пояснения может требовать уточнения.",
+      "needs_review": true
+    },
+    {
+      "id": "alg-022b",
+      "topic": "trigonometry",
+      "question": "Найдите все корни уравнения $\\sin x=\\dfrac{1}{\\sqrt2}$, принадлежащие промежутку $[-\\pi;2\\pi]$.",
+      "context": null,
+      "options": [
+        "$-\\dfrac{3\\pi}{4};\\ \\dfrac{\\pi}{4}$",
+        "$\\dfrac{\\pi}{4};\\ \\dfrac{7\\pi}{4}$",
+        "$\\dfrac{\\pi}{4};\\ \\dfrac{5\\pi}{4}$",
+        "$\\dfrac{\\pi}{4};\\ \\dfrac{3\\pi}{4}$"
+      ],
+      "answer": 3,
+      "explanation": "Так как $\\dfrac{1}{\\sqrt2}=\\dfrac{\\sqrt2}{2}$, решения уравнения: $x=\\dfrac{\\pi}{4}+2\\pi n$ и $x=\\dfrac{3\\pi}{4}+2\\pi n$. На промежутке $[-\\pi;2\\pi]$ это $\\dfrac{\\pi}{4}$ и $\\dfrac{3\\pi}{4}$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-024b",
+      "topic": "trigonometry",
+      "question": "Выберите верное неравенство:",
+      "context": null,
+      "options": [
+        "$\\sin\\left(-\\dfrac{\\pi}{4}\\right)>\\sin\\left(-\\dfrac{\\pi}{3}\\right)$",
+        "$\\sin\\dfrac{3\\pi}{4}<\\sin\\dfrac{5\\pi}{4}$",
+        "$\\sin\\dfrac{\\pi}{3}<\\sin\\dfrac{4\\pi}{3}$",
+        "$\\sin\\dfrac{7\\pi}{6}>\\sin\\dfrac{5\\pi}{6}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\sin\\left(-\\frac\\pi4\\right)=-\\frac{\\sqrt2}{2}\\approx-0{,}71$, а $\\sin\\left(-\\frac\\pi3\\right)=-\\frac{\\sqrt3}{2}\\approx-0{,}87$, и $-0{,}71>-0{,}87$ — верно. Остальные неравенства неверны: $\\sin\\frac{3\\pi}{4}>0>\\sin\\frac{5\\pi}{4}$; $\\sin\\frac\\pi3>0>\\sin\\frac{4\\pi}{3}$; $\\sin\\frac{7\\pi}{6}<0<\\sin\\frac{5\\pi}{6}$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-060",
+      "topic": "trigonometry",
+      "question": "Решите неравенство $\\sin\\dfrac{x}{2}\\ge\\dfrac{1}{2}$.",
+      "context": null,
+      "options": [
+        "$\\dfrac{\\pi}{6}+4\\pi n\\le x<\\dfrac{3\\pi}{2}+4\\pi n,\\ n\\in Z$",
+        "$\\dfrac{\\pi}{3}+4\\pi n\\le x\\le\\dfrac{5\\pi}{3}+4\\pi n,\\ n\\in Z$",
+        "$\\dfrac{\\pi}{3}+4\\pi n<x<\\dfrac{5\\pi}{3}+4\\pi n,\\ n\\in Z$",
+        "$\\dfrac{\\pi}{4}+3\\pi n\\le x\\le\\dfrac{3\\pi}{2}+4\\pi n,\\ n\\in Z$",
+        "$\\dfrac{\\pi}{3}-\\pi n<x<\\dfrac{5\\pi}{2}+2\\pi n,\\ n\\in Z$"
+      ],
+      "answer": 1,
+      "explanation": "Неравенство $\\sin t\\ge\\frac12$ выполняется при $\\frac\\pi6+2\\pi n\\le t\\le\\frac{5\\pi}{6}+2\\pi n$. Подставляя $t=\\frac x2$ и умножая на $2$, получаем $\\dfrac{\\pi}{3}+4\\pi n\\le x\\le\\dfrac{5\\pi}{3}+4\\pi n$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-064",
+      "topic": "trigonometry",
+      "question": "Решите уравнение $\\cos(-2x)=-\\dfrac{\\sqrt3}{2}$.",
+      "context": null,
+      "options": [
+        "$\\pm\\dfrac{3\\pi}{6}+2\\pi n,\\ n\\in Z$",
+        "$\\dfrac{5\\pi}{12}+2\\pi n,\\ n\\in Z$",
+        "$5\\pi n,\\ n\\in Z$",
+        "$\\pm\\dfrac{5\\pi}{12}+\\pi n,\\ n\\in Z$"
+      ],
+      "answer": 3,
+      "explanation": "Так как косинус чётный, $\\cos(-2x)=\\cos2x=-\\frac{\\sqrt3}{2}$. Отсюда $2x=\\pm\\dfrac{5\\pi}{6}+2\\pi n$, и $x=\\pm\\dfrac{5\\pi}{12}+\\pi n$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-068",
+      "topic": "trigonometry",
+      "question": "Упростите выражение $2\\sin 2\\cdot\\cos 2\\,(\\cos^2 2-\\sin^2 2)$.",
+      "context": null,
+      "options": [
+        "$\\dfrac{1}{2}\\sin 8$",
+        "$2\\sin 4$",
+        "$2\\sin 8$",
+        "$\\dfrac{1}{2}\\sin 4$"
+      ],
+      "answer": 0,
+      "explanation": "По формулам двойного угла $2\\sin2\\cos2=\\sin4$, а $\\cos^2 2-\\sin^2 2=\\cos4$. Тогда $\\sin4\\cdot\\cos4=\\dfrac12\\sin8$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-069",
+      "topic": "trigonometry",
+      "question": "Решите систему неравенств $\\begin{cases}\\tan x\\ge0,\\\\ \\cos x\\ge0.\\end{cases}$",
+      "context": null,
+      "options": [
+        "$\\left[2\\pi n;\\,\\dfrac{\\pi}{2}+2\\pi n\\right),\\ n\\in Z$",
+        "$\\left(\\dfrac{\\pi}{2}+2\\pi n;\\,\\pi+2\\pi n\\right),\\ n\\in Z$",
+        "$\\left(2\\pi n;\\,\\dfrac{\\pi}{2}+2\\pi n\\right),\\ n\\in Z$",
+        "$\\left(\\dfrac{\\pi}{2}+2\\pi n;\\,\\pi+2\\pi n\\right],\\ n\\in Z$"
+      ],
+      "answer": 0,
+      "explanation": "$\\cos x\\ge0$ на отрезках $\\left[-\\frac\\pi2+2\\pi n;\\frac\\pi2+2\\pi n\\right]$, а $\\tan x\\ge0$ — на $[\\pi n;\\frac\\pi2+\\pi n)$. Оба условия одновременно выполнены в первой четверти: $\\left[2\\pi n;\\dfrac{\\pi}{2}+2\\pi n\\right)$ (правый конец исключён, так как там $\\tan x$ не определён).",
+      "needs_review": false
+    },
+    {
+      "id": "alg-013",
+      "topic": "functions",
+      "question": "Найдите область определения функции $y=2\\sin x+\\tan x$.",
+      "context": null,
+      "options": [
+        "$x$ — любое число",
+        "$x\\in R$, кроме $x=0$",
+        "$x\\in R$, кроме $x=\\dfrac{\\pi}{2}+\\pi n,\\ n\\in Z$",
+        "$x\\in R$, кроме $x=1$"
+      ],
+      "answer": 2,
+      "explanation": "Синус определён всюду, а тангенс $\\tan x=\\dfrac{\\sin x}{\\cos x}$ не определён там, где $\\cos x=0$, то есть при $x=\\dfrac{\\pi}{2}+\\pi n$. Эти точки и исключаются из области определения.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-014",
+      "topic": "functions",
+      "question": "Какими свойствами обладает функция $y=2-\\sin 3x$?",
+      "context": null,
+      "options": [
+        "нечётная, периодическая",
+        "ни чётная, ни нечётная, непериодическая",
+        "чётная, периодическая",
+        "ни чётная, ни нечётная, периодическая"
+      ],
+      "answer": 3,
+      "explanation": "Из-за слагаемого $2$ функция не симметрична: $y(-x)=2-\\sin(-3x)=2+\\sin3x$, что не равно ни $y(x)$, ни $-y(x)$ — значит, она ни чётная, ни нечётная. Но $\\sin3x$ периодичен, поэтому и вся функция периодическая (период $\\frac{2\\pi}{3}$).",
+      "needs_review": false
+    },
+    {
+      "id": "alg-016b",
+      "topic": "functions",
+      "question": "Найдите наименьший положительный период функции $y=2\\sin 3x$.",
+      "context": null,
+      "options": [
+        "$\\pi$",
+        "$3\\pi$",
+        "$\\dfrac{\\pi}{3}$",
+        "$\\dfrac{2\\pi}{3}$"
+      ],
+      "answer": 3,
+      "explanation": "Период функции $\\sin(kx)$ равен $\\dfrac{2\\pi}{|k|}$. Здесь $k=3$, поэтому наименьший положительный период равен $\\dfrac{2\\pi}{3}$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-018b",
+      "topic": "functions",
+      "question": "Найдите длину отрезка, который является областью значений функции $y=3-4\\sin^2 x$.",
+      "context": null,
+      "options": [
+        "$1$",
+        "$2$",
+        "$3$",
+        "$4$"
+      ],
+      "answer": 3,
+      "explanation": "Так как $\\sin^2 x$ принимает значения от $0$ до $1$, выражение $4\\sin^2 x$ — от $0$ до $4$, а $y=3-4\\sin^2 x$ — от $3-4=-1$ до $3$. Область значений $[-1;3]$ имеет длину $4$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-019b",
+      "topic": "functions",
+      "question": "Сколько целых чисел из промежутка $\\left[-\\dfrac{3\\pi}{2};2\\pi\\right]$ принадлежит области определения функции $y=\\sqrt{\\cos x}$?",
+      "context": null,
+      "options": [
+        "$5$",
+        "$6$",
+        "$7$",
+        "$8$"
+      ],
+      "answer": 0,
+      "explanation": "Нужно $\\cos x\\ge0$. Промежуток $\\left[-\\frac{3\\pi}{2};2\\pi\\right]\\approx[-4{,}71;6{,}28]$ содержит целые $-4,\\dots,6$. Проверяя косинус, получаем неотрицательность при $x=-1,0,1,5,6$ — всего $5$ целых чисел.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-020b",
+      "topic": "functions",
+      "question": "Найдите область определения функции $y=\\dfrac{1-2\\sin^2 x}{3x}$.",
+      "context": null,
+      "options": [
+        "$x\\in R$",
+        "$x\\in R$, кроме $x=0$",
+        "$x\\in R$, кроме $x=\\dfrac{\\pi}{2}+\\pi n,\\ n\\in Z$",
+        "$x\\in R$, кроме $x=1$"
+      ],
+      "answer": 1,
+      "explanation": "Числитель определён при всех $x$. Дробь существует, если знаменатель $3x\\neq0$, то есть $x\\neq0$. Значит, область определения — все действительные числа, кроме $x=0$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-021b",
+      "topic": "functions",
+      "question": "Какими свойствами обладает функция $y=3x+\\cos x$?",
+      "context": null,
+      "options": [
+        "нечётная, периодическая",
+        "ни чётная, ни нечётная, непериодическая",
+        "чётная, периодическая",
+        "ни чётная, ни нечётная, периодическая"
+      ],
+      "answer": 1,
+      "explanation": "$y(-x)=-3x+\\cos x$, что не совпадает ни с $y(x)$, ни с $-y(x)$, — функция ни чётная, ни нечётная. Слагаемое $3x$ неограниченно растёт, поэтому функция непериодическая.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-023b",
+      "topic": "functions",
+      "question": "Найдите наименьший положительный период функции $y=2\\sin\\dfrac{x}{3}$.",
+      "context": null,
+      "options": [
+        "$6\\pi$",
+        "$3\\pi$",
+        "$\\dfrac{\\pi}{3}$",
+        "$\\dfrac{2\\pi}{3}$"
+      ],
+      "answer": 0,
+      "explanation": "Период $\\sin(kx)$ равен $\\dfrac{2\\pi}{|k|}$. Здесь $k=\\dfrac13$, поэтому период $=\\dfrac{2\\pi}{1/3}=6\\pi$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-025b",
+      "topic": "functions",
+      "question": "Найдите длину отрезка, который является областью значений функции $y=5+4\\cos^2 x$.",
+      "context": null,
+      "options": [
+        "$7$",
+        "$5$",
+        "$3$",
+        "$4$"
+      ],
+      "answer": 3,
+      "explanation": "Поскольку $\\cos^2 x\\in[0;1]$, выражение $4\\cos^2 x\\in[0;4]$, а $y=5+4\\cos^2 x\\in[5;9]$. Длина отрезка значений равна $9-5=4$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-026b",
+      "topic": "functions",
+      "question": "Сколько целых чисел из промежутка $\\left[-\\dfrac{\\pi}{2};2\\pi\\right]$ принадлежит области определения функции $y=\\sqrt{\\tan x}$?",
+      "context": null,
+      "options": [
+        "$1$",
+        "$6$",
+        "$7$",
+        "$8$"
+      ],
+      "answer": 0,
+      "explanation": "Требуется $\\tan x\\ge0$ и определённость тангенса. Целые числа промежутка $\\left[-\\frac\\pi2;2\\pi\\right]\\approx[-1{,}57;6{,}28]$ — это $-1,0,1,2,3,4,5,6$. Неотрицательный тангенс получается при $x=0,1,4$ — то есть три значения, что не совпадает ни с одним вариантом ответа. Формулировка/варианты, по-видимому, содержат опечатку — требуется проверка учителя.",
+      "needs_review": true
+    },
+    {
+      "id": "alg-065",
+      "topic": "functions",
+      "question": "Найдите область определения функции $y=\\dfrac{\\sin 4x}{4^x-2^x}$.",
+      "context": null,
+      "options": [
+        "$x\\neq4$",
+        "$x\\neq0$",
+        "$(0;+\\infty)$",
+        "$(-1;1)$"
+      ],
+      "answer": 1,
+      "explanation": "Дробь определена, когда знаменатель не равен нулю: $4^x-2^x\\neq0$, то есть $2^{2x}\\neq2^x$, откуда $2x\\neq x$ и $x\\neq0$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-027",
+      "topic": "derivative",
+      "question": "Найдите угловой коэффициент касательной, проведённой к графику функции $f(x)=3+2x-x^2$ в его точке с абсциссой $x_0=1$.",
+      "context": null,
+      "options": [
+        "$1$",
+        "$-2$",
+        "$0$",
+        "$4$"
+      ],
+      "answer": 2,
+      "explanation": "Угловой коэффициент касательной равен производной в точке. $f'(x)=2-2x$, и $f'(1)=2-2=0$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-028",
+      "topic": "derivative",
+      "question": "Найдите угловой коэффициент касательной, проведённой к графику функции $f(x)=x^5-5x^2-3$ в его точке с абсциссой $x_0=-1$.",
+      "context": null,
+      "options": [
+        "$15$",
+        "$12$",
+        "$11$",
+        "$7$"
+      ],
+      "answer": 0,
+      "explanation": "$f'(x)=5x^4-10x$. В точке $x_0=-1$: $f'(-1)=5\\cdot1-10\\cdot(-1)=5+10=15$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-029",
+      "topic": "derivative",
+      "question": "Через точку графика функции $y=x^3+2\\ln\\dfrac{x}{2}$ с абсциссой $x_0=2$ проведена касательная. Найдите тангенс угла наклона этой касательной к оси абсцисс.",
+      "context": null,
+      "options": [
+        "$11$",
+        "$12$",
+        "$13$",
+        "$14$"
+      ],
+      "answer": 2,
+      "explanation": "Тангенс угла наклона равен производной в точке. $y'=3x^2+2\\cdot\\dfrac{1}{x}$ (производная $\\ln\\frac x2$ равна $\\frac1x$). При $x_0=2$: $y'=3\\cdot4+\\dfrac{2}{2}=12+1=13$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-030",
+      "topic": "derivative",
+      "question": "Через точку графика функции $y=\\dfrac{\\ln\\frac{x}{2}}{2}+e^x-x$ с абсциссой $x_0=1$ проведена касательная. Найдите тангенс угла наклона этой касательной к оси абсцисс.",
+      "context": null,
+      "options": [
+        "$e^x+1$",
+        "$e^x-1$",
+        "$e^{-\\frac12}$",
+        "$e-\\dfrac{1}{2}$"
+      ],
+      "answer": 3,
+      "explanation": "$y'=\\dfrac{1}{2}\\cdot\\dfrac{1}{x}+e^x-1=\\dfrac{1}{2x}+e^x-1$. В точке $x_0=1$: $y'=\\dfrac12+e-1=e-\\dfrac12$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-031",
+      "topic": "derivative",
+      "question": "Найдите тангенс угла наклона касательной к графику функции $f(x)=5x^2+3x-1$ в точке с абсциссой $x_0=0{,}2$.",
+      "context": null,
+      "options": [
+        "$5$",
+        "$-0{,}2$",
+        "$\\dfrac{3}{5}$",
+        "$53$"
+      ],
+      "answer": 0,
+      "explanation": "$f'(x)=10x+3$. В точке $x_0=0{,}2$: $f'(0{,}2)=10\\cdot0{,}2+3=2+3=5$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-032",
+      "topic": "derivative",
+      "question": "Найдите угловой коэффициент касательной, проведённой к графику функции $f(x)=9x-4x^3$ в его точке с абсциссой $x_0=1$.",
+      "context": null,
+      "options": [
+        "$-3$",
+        "$0$",
+        "$3$",
+        "$5$"
+      ],
+      "answer": 0,
+      "explanation": "$f'(x)=9-12x^2$. В точке $x_0=1$: $f'(1)=9-12=-3$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-033",
+      "topic": "derivative",
+      "question": "Через точку графика функции $y=\\dfrac{\\sin(3x+6)}{3}+\\dfrac{x^3}{2}$ с абсциссой $x_0=-2$ проведена касательная. Найдите тангенс угла наклона этой касательной к оси абсцисс.",
+      "context": null,
+      "options": [
+        "$7$",
+        "$-3$",
+        "$-5$",
+        "$-9$"
+      ],
+      "answer": 0,
+      "explanation": "$y'=\\dfrac{3\\cos(3x+6)}{3}+\\dfrac{3x^2}{2}=\\cos(3x+6)+\\dfrac{3x^2}{2}$. При $x_0=-2$: $\\cos(-6+6)+\\dfrac{3\\cdot4}{2}=\\cos0+6=1+6=7$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-034",
+      "topic": "derivative",
+      "question": "Через точку графика функции $y=x+\\ln x+\\dfrac{1}{x}$ с абсциссой $x_0=2$ проведена касательная. Найдите тангенс угла наклона этой касательной к оси абсцисс.",
+      "context": null,
+      "options": [
+        "$2\\dfrac{1}{4}$",
+        "$1\\dfrac{1}{4}$",
+        "$1\\dfrac{3}{4}$",
+        "$\\dfrac{3}{4}$"
+      ],
+      "answer": 1,
+      "explanation": "$y'=1+\\dfrac{1}{x}-\\dfrac{1}{x^2}$. В точке $x_0=2$: $y'=1+\\dfrac12-\\dfrac14=1\\dfrac14$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-035",
+      "topic": "derivative",
+      "question": "Через точку графика функции $y=2\\ln\\dfrac{x}{2}+\\tan(x+2)$ с абсциссой $x_0=-2$ проведена касательная. Найдите тангенс угла наклона этой касательной к оси абсцисс.",
+      "context": null,
+      "options": [
+        "$\\dfrac{1}{2}$",
+        "$-1$",
+        "$-\\dfrac{1}{2}$",
+        "$0$"
+      ],
+      "answer": 3,
+      "explanation": "$y'=2\\cdot\\dfrac{1}{x}+\\dfrac{1}{\\cos^2(x+2)}$. При $x_0=-2$: $2\\cdot\\left(-\\dfrac12\\right)+\\dfrac{1}{\\cos^2 0}=-1+1=0$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-036",
+      "topic": "derivative",
+      "question": "Найдите угловой коэффициент касательной, проведённой к графику функции $f(x)=\\dfrac{x}{x-1}$ в точке $x_0=0$.",
+      "context": null,
+      "options": [
+        "$1$",
+        "$0$",
+        "$0{,}5$",
+        "$-1$"
+      ],
+      "answer": 3,
+      "explanation": "По формуле производной частного $f'(x)=\\dfrac{(x-1)-x}{(x-1)^2}=\\dfrac{-1}{(x-1)^2}$. В точке $x_0=0$: $f'(0)=\\dfrac{-1}{1}=-1$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-037",
+      "topic": "derivative",
+      "question": "Найдите угловой коэффициент касательной, проведённой к графику функции $f(x)=e^x+2x$ в точке $x_0=0$.",
+      "context": null,
+      "options": [
+        "$3$",
+        "$0$",
+        "$2$",
+        "$e+2$"
+      ],
+      "answer": 0,
+      "explanation": "$f'(x)=e^x+2$. В точке $x_0=0$: $f'(0)=e^0+2=1+2=3$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-038",
+      "topic": "derivative",
+      "question": "При движении тела по прямой расстояние $S$ (в метрах) от начальной точки изменяется по закону $S(t)=t^3-t^2+5t+1$ ($t$ — время в секундах). Найдите скорость (м/с) тела через $3$ секунды после начала движения.",
+      "context": null,
+      "options": [
+        "$26$",
+        "$24$",
+        "$16$",
+        "$30$"
+      ],
+      "answer": 0,
+      "explanation": "Скорость — производная пути: $V(t)=S'(t)=3t^2-2t+5$. При $t=3$: $V=27-6+5=26$ м/с.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-039",
+      "topic": "derivative",
+      "question": "Найдите угловой коэффициент касательной, проведённой к графику функции $f(x)=x^3-x^4+17x+8$ в точке $x_0=-3$.",
+      "context": null,
+      "options": [
+        "$-151$",
+        "$152$",
+        "$-64$",
+        "$52$"
+      ],
+      "answer": 1,
+      "explanation": "$f'(x)=3x^2-4x^3+17$. В точке $x_0=-3$: $f'(-3)=3\\cdot9-4\\cdot(-27)+17=27+108+17=152$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-040",
+      "topic": "derivative",
+      "question": "При движении тела по прямой расстояние (в метрах) изменяется по закону $s(t)=\\dfrac{t^3}{3}-4t^2+7t+2$ ($t$ — время в секундах). Через сколько секунд после начала движения тело сделает вторую мгновенную остановку ($V_{мгн}=0$)?",
+      "context": null,
+      "options": [
+        "$1$",
+        "$7$",
+        "$5$",
+        "$8$"
+      ],
+      "answer": 1,
+      "explanation": "Скорость $V(t)=s'(t)=t^2-8t+7$. Остановки при $V=0$: $t^2-8t+7=0$, корни $t=1$ и $t=7$. Вторая остановка наступает при $t=7$ с.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-041",
+      "topic": "derivative",
+      "question": "При движении тела по прямой расстояние (в метрах) изменяется по закону $s(t)=\\dfrac{t^4}{4}-\\dfrac{t^3}{3}+t^2+1$ ($t$ — время в секундах). Найдите скорость тела (м/с) через $4$ секунды после начала движения.",
+      "context": null,
+      "options": [
+        "$18$",
+        "$72$",
+        "$56$",
+        "$48$"
+      ],
+      "answer": 2,
+      "explanation": "Скорость $V(t)=s'(t)=t^3-t^2+2t$. При $t=4$: $V=64-16+8=56$ м/с.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-054",
+      "topic": "derivative",
+      "question": "Вычислите $f'(-2)$ и $f'(2)$, если $f(x)=2x^3-3x^2+6$.",
+      "context": null,
+      "options": [
+        "$-16;\\ 5$",
+        "$22;\\ -10$",
+        "$-18;\\ 6$",
+        "$36;\\ 12$"
+      ],
+      "answer": 3,
+      "explanation": "$f'(x)=6x^2-6x$. Тогда $f'(-2)=6\\cdot4-6\\cdot(-2)=24+12=36$, а $f'(2)=6\\cdot4-6\\cdot2=24-12=12$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-066",
+      "topic": "derivative",
+      "question": "Дана функция $f(x)=\\dfrac{3x-2}{5x+8}$. Найдите $f'(x)$.",
+      "context": null,
+      "options": [
+        "$\\dfrac{24}{(5x+8)^2}$",
+        "$\\dfrac{24}{5x+8}$",
+        "$\\dfrac{24x}{(5x+8)^2}$",
+        "$\\dfrac{34}{(5x+8)^2}$"
+      ],
+      "answer": 3,
+      "explanation": "По формуле производной частного $f'(x)=\\dfrac{3(5x+8)-5(3x-2)}{(5x+8)^2}=\\dfrac{15x+24-15x+10}{(5x+8)^2}=\\dfrac{34}{(5x+8)^2}$ — это вариант D.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-061",
+      "topic": "derivative",
+      "question": "Найдите производную функции $f(x)=\\ln\\sqrt{x-1}$.",
+      "context": null,
+      "options": [
+        "$\\dfrac{2}{x+1}$",
+        "$\\dfrac{1}{2(x-1)}$",
+        "$\\dfrac{\\sqrt{x-1}}{2}$",
+        "$\\dfrac{1}{2\\sqrt{x-1}}$",
+        "$\\dfrac{2}{x-1}$"
+      ],
+      "answer": 1,
+      "explanation": "Удобно записать $f(x)=\\ln\\sqrt{x-1}=\\dfrac12\\ln(x-1)$. Тогда $f'(x)=\\dfrac12\\cdot\\dfrac{1}{x-1}=\\dfrac{1}{2(x-1)}$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-042",
+      "topic": "limits_integrals",
+      "question": "Вычислите предел $\\lim\\limits_{x\\to\\infty}\\dfrac{250}{x}$.",
+      "context": null,
+      "options": [
+        "$250$",
+        "$\\infty$",
+        "$0$",
+        "$1$"
+      ],
+      "answer": 2,
+      "explanation": "При неограниченном росте $x$ дробь $\\dfrac{250}{x}$ стремится к нулю: знаменатель растёт, числитель постоянен. Предел равен $0$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-043",
+      "topic": "limits_integrals",
+      "question": "Вычислите предел $\\lim\\limits_{x\\to\\infty}\\left(6-\\dfrac{40}{3x^2}\\right)$.",
+      "context": null,
+      "options": [
+        "$0$",
+        "$-34$",
+        "$1$",
+        "$6$"
+      ],
+      "answer": 3,
+      "explanation": "При $x\\to\\infty$ слагаемое $\\dfrac{40}{3x^2}\\to0$, поэтому предел равен $6-0=6$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-044",
+      "topic": "limits_integrals",
+      "question": "Вычислите предел $\\lim\\limits_{x\\to\\infty}\\dfrac{9x-5}{3+x}$.",
+      "context": null,
+      "options": [
+        "$1$",
+        "$9$",
+        "$0$",
+        "$\\infty$"
+      ],
+      "answer": 1,
+      "explanation": "При одинаковой старшей степени числителя и знаменателя предел равен отношению коэффициентов при ней. Здесь это $\\dfrac{9}{1}=9$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-045",
+      "topic": "limits_integrals",
+      "question": "Вычислите предел $\\lim\\limits_{x\\to\\infty}\\dfrac{8x^2+6x-3}{4x^2+8x}$.",
+      "context": null,
+      "options": [
+        "$2$",
+        "$\\infty$",
+        "$\\dfrac{1}{2}$",
+        "$1$"
+      ],
+      "answer": 0,
+      "explanation": "Старшие степени совпадают ($x^2$), поэтому предел равен отношению старших коэффициентов: $\\dfrac{8}{4}=2$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-046",
+      "topic": "limits_integrals",
+      "question": "Вычислите предел $\\lim\\limits_{x\\to\\infty}\\dfrac{9x^3+6x}{6x^2-4x+1}$.",
+      "context": null,
+      "options": [
+        "$1$",
+        "$\\infty$",
+        "$1{,}5$",
+        "$0$"
+      ],
+      "answer": 1,
+      "explanation": "Степень числителя ($x^3$) выше степени знаменателя ($x^2$), поэтому дробь неограниченно растёт. Предел равен $\\infty$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-047",
+      "topic": "limits_integrals",
+      "question": "Вычислите предел $\\lim\\limits_{x\\to\\infty}\\dfrac{8x+5}{x^2-x+1}$.",
+      "context": null,
+      "options": [
+        "$0$",
+        "$1$",
+        "$8$",
+        "$\\infty$"
+      ],
+      "answer": 0,
+      "explanation": "Степень знаменателя ($x^2$) выше степени числителя ($x$), поэтому дробь стремится к нулю. Предел равен $0$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-048",
+      "topic": "limits_integrals",
+      "question": "Вычислите предел $\\lim\\limits_{x\\to3}\\dfrac{x^2-9}{x-3}$.",
+      "context": null,
+      "options": [
+        "$0$",
+        "$\\infty$",
+        "$6$",
+        "$3$"
+      ],
+      "answer": 2,
+      "explanation": "Раскрываем неопределённость $\\frac00$: $\\dfrac{x^2-9}{x-3}=\\dfrac{(x-3)(x+3)}{x-3}=x+3$. При $x\\to3$ получаем $6$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-049",
+      "topic": "limits_integrals",
+      "question": "Вычислите предел $\\lim\\limits_{x\\to2}\\dfrac{x^2+x-6}{x^2-4}$.",
+      "context": null,
+      "options": [
+        "$1$",
+        "$1{,}25$",
+        "$1{,}5$",
+        "$\\infty$"
+      ],
+      "answer": 1,
+      "explanation": "Разложим: $\\dfrac{(x+3)(x-2)}{(x-2)(x+2)}=\\dfrac{x+3}{x+2}$. При $x\\to2$: $\\dfrac{5}{4}=1{,}25$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-050",
+      "topic": "limits_integrals",
+      "question": "Вычислите предел $\\lim\\limits_{x\\to1}\\dfrac{x^2+3x-4}{x^3-1}$.",
+      "context": null,
+      "options": [
+        "$\\dfrac{2}{3}$",
+        "$0$",
+        "$1$",
+        "$\\dfrac{5}{3}$"
+      ],
+      "answer": 3,
+      "explanation": "Раскладываем: числитель $=(x+4)(x-1)$, знаменатель $=(x-1)(x^2+x+1)$. Сократив на $(x-1)$, получаем $\\dfrac{x+4}{x^2+x+1}$. При $x\\to1$: $\\dfrac{5}{3}$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-051",
+      "topic": "limits_integrals",
+      "question": "Вычислите предел $\\lim\\limits_{x\\to5}\\dfrac{x^2-3x-10}{x^2-x-20}$.",
+      "context": null,
+      "options": [
+        "$\\dfrac{7}{9}$",
+        "$\\infty$",
+        "$1{,}5$",
+        "$\\dfrac{4}{3}$"
+      ],
+      "answer": 0,
+      "explanation": "Раскладываем на множители: $\\dfrac{(x-5)(x+2)}{(x-5)(x+4)}=\\dfrac{x+2}{x+4}$. При $x\\to5$: $\\dfrac{7}{9}$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-055",
+      "topic": "limits_integrals",
+      "question": "Вычислите интеграл $\\displaystyle\\int_{\\pi/6}^{\\pi/4}\\dfrac{1}{\\sin^2 x}\\,dx$.",
+      "context": null,
+      "options": [
+        "$1-\\sqrt3$",
+        "$-\\sqrt3$",
+        "$\\sqrt3$",
+        "$-1+\\sqrt3$",
+        "$1$"
+      ],
+      "answer": 3,
+      "explanation": "Первообразная функции $\\dfrac{1}{\\sin^2 x}$ — это $-\\cot x$. Тогда $\\int_{\\pi/6}^{\\pi/4}\\dfrac{dx}{\\sin^2 x}=\\big[-\\cot x\\big]_{\\pi/6}^{\\pi/4}=-\\cot\\dfrac{\\pi}{4}+\\cot\\dfrac{\\pi}{6}=-1+\\sqrt3$.",
+      "needs_review": false
+    },
+    {
+      "id": "alg-070",
+      "topic": "limits_integrals",
+      "question": "Вычислите интеграл $\\displaystyle\\int_{0}^{\\pi}\\dfrac{\\cos^2 x+1}{\\cos^2 x}\\,dx$.",
+      "context": null,
+      "options": [
+        "$\\pi$",
+        "$\\dfrac{\\pi}{2}$",
+        "$\\dfrac{3\\pi}{2}$",
+        "$0$"
+      ],
+      "answer": 0,
+      "explanation": "Разделим почленно: $\\dfrac{\\cos^2 x+1}{\\cos^2 x}=1+\\dfrac{1}{\\cos^2 x}$. Первообразная равна $x+\\tan x$. Формально подставляя пределы, $\\big[x+\\tan x\\big]_0^{\\pi}=(\\pi+0)-(0+0)=\\pi$. (Строго говоря, $\\tan x$ имеет разрыв в точке $\\frac\\pi2$, поэтому интеграл несобственный; здесь приведён ожидаемый по ключу ответ.)",
+      "needs_review": true
+    }
+  ]
+}

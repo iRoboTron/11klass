@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<!--
+  Тренажёр · 11 класс — главная страница приложения.
+  Три экрана (выбор предмета / квиз / завершение) переключаются в app.js.
+  Логика прохождения и работа с данными — в app.js. Стили — styles.css.
+-->
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Тренажёр · 11 класс</title>
+  <meta name="description" content="Тренажёр для подготовки к аттестации, 11 класс. Тесты по предметам с пояснениями." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>" />
+
+  <!-- KaTeX для формул (алгебра, физика, химия, вероятность/статистика) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <button id="home-btn" class="home-btn" hidden>← Предметы</button>
+    <h1 id="app-title">🎓 Тренажёр · 11 класс</h1>
+    <div class="topbar-spacer"></div>
+  </header>
+
+  <main id="app">
+    <!-- Экран выбора предмета -->
+    <section id="screen-subjects" class="screen">
+      <p class="lead">Выбери предмет, чтобы начать тренировку. Вопросы сгруппированы по темам, прогресс сохраняется автоматически.</p>
+      <div id="subjects-grid" class="subjects-grid"></div>
+    </section>
+
+    <!-- Экран тренажёра -->
+    <section id="screen-quiz" class="screen" hidden>
+      <div class="quiz-head">
+        <div class="quiz-meta">
+          <span id="quiz-topic" class="topic-chip"></span>
+          <span id="quiz-counter" class="counter"></span>
+        </div>
+        <div class="progress">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+      </div>
+
+      <div id="question-card" class="card">
+        <div id="question-text" class="question-text"></div>
+        <div id="options" class="options"></div>
+        <div id="feedback" class="feedback" hidden></div>
+
+        <details id="hint" class="hint">
+          <summary>💡 Показать пояснение к теме</summary>
+          <div id="hint-body" class="hint-body"></div>
+          <p class="hint-note">Если открыть пояснение — вопрос повторится ещё раз.</p>
+        </details>
+
+        <div class="actions">
+          <button id="next-btn" class="btn btn-primary" hidden>Дальше →</button>
+          <button id="retry-btn" class="btn btn-secondary" hidden>Попробовать снова</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Экран завершения -->
+    <section id="screen-done" class="screen" hidden>
+      <div class="card done-card">
+        <div class="done-emoji">🏆</div>
+        <h2>Предмет пройден!</h2>
+        <p id="done-text"></p>
+        <div class="actions center">
+          <button id="restart-btn" class="btn btn-secondary">Пройти заново</button>
+          <button id="back-btn" class="btn btn-primary">К предметам</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>11 класс · дистанционное обучение</span>
+    <button id="reset-progress" class="link-btn" hidden>Сбросить прогресс предмета</button>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

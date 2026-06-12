@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<!--
+  Редактор вопросов для учителя (без бэкенда).
+  Загружает src/data/<предмет>.json, позволяет менять правильный ответ,
+  пояснение и флаг needs_review. Правки хранятся в localStorage,
+  итог выгружается кнопкой «Скачать исправленный JSON» (заменяет файл данных).
+-->
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Редактор вопросов · учитель · 11 класс</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+<style>
+  :root{--bg:#11132a;--card:#1d2145;--card2:#262b55;--text:#e8eaf6;--muted:#9aa0c7;--accent:#6c8cff;--ok:#2ecc71;--bad:#ff5d6c;--warn:#ffd479;}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Segoe UI",system-ui,Arial,sans-serif;background:var(--bg);color:var(--text)}
+  header{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:14px 20px;background:#0f1226ee;backdrop-filter:blur(6px);border-bottom:1px solid #ffffff14}
+  header h1{font-size:1rem;margin:0;margin-right:auto}
+  select,button,input[type=search]{font:inherit;color:var(--text);background:var(--card2);border:1px solid #ffffff1f;border-radius:9px;padding:8px 12px;cursor:pointer}
+  button.primary{background:linear-gradient(90deg,var(--accent),#8a6cff);border:none;font-weight:600}
+  button:hover{filter:brightness(1.1)}
+  main{max-width:900px;margin:0 auto;padding:20px 16px 80px}
+  .hint{color:var(--muted);line-height:1.5;margin:0 0 18px;font-size:.92rem}
+  .stat{color:var(--muted);font-size:.85rem}
+  .q{background:linear-gradient(160deg,var(--card),#171a36);border:1px solid #ffffff14;border-radius:14px;padding:18px 18px;margin-bottom:16px}
+  .q.review{border-color:#ffd47966;box-shadow:0 0 0 1px #ffd47933 inset}
+  .q .top{display:flex;align-items:center;gap:10px;margin-bottom:8px;flex-wrap:wrap}
+  .q .id{font-size:.78rem;color:var(--muted)}
+  .chip{font-size:.74rem;background:#6c8cff26;color:#c5d0ff;border:1px solid #6c8cff4d;border-radius:999px;padding:3px 9px}
+  .chip.rev{background:#ffd47922;color:var(--warn);border-color:#ffd47955}
+  .qtext{font-weight:600;font-size:1.05rem;line-height:1.45;margin-bottom:12px}
+  label.opt{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border:1.5px solid #ffffff1a;border-radius:10px;margin-bottom:7px;cursor:pointer;line-height:1.4}
+  label.opt.correct{border-color:var(--ok);background:#2ecc7117}
+  textarea{width:100%;min-height:70px;background:var(--card2);color:var(--text);border:1px solid #ffffff1f;border-radius:10px;padding:10px;font:inherit;line-height:1.45;resize:vertical}
+  .row{display:flex;align-items:center;gap:14px;margin-top:10px;flex-wrap:wrap}
+  .row label{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:.9rem;cursor:pointer}
+  .empty{color:var(--muted);text-align:center;padding:40px}
+  .savebar{position:fixed;bottom:0;left:0;right:0;display:flex;gap:12px;justify-content:center;align-items:center;padding:12px;background:#0f1226ee;border-top:1px solid #ffffff14;backdrop-filter:blur(6px)}
+  .savebar .stat{margin-right:auto;padding-left:10px}
+</style>
+</head>
+<body>
+<header>
+  <h1>✏️ Редактор вопросов — для учителя</h1>
+  <select id="subject"></select>
+  <select id="filter">
+    <option value="all">Все вопросы</option>
+    <option value="review">Только «на проверку» (needs_review)</option>
+  </select>
+  <input type="search" id="search" placeholder="поиск по тексту…" />
+</header>
+
+<main>
+  <p class="hint">
+    Выберите предмет. Можно поправить <b>правильный ответ</b> (точка слева), <b>пояснение</b> и снять флаг
+    <b>«на проверку»</b>. Изменения хранятся в браузере. Когда закончите — нажмите
+    «Скачать исправленный JSON» и пришлите файл (он заменит <code>data/&lt;предмет&gt;.json</code> на сайте).
+    Жёлтой рамкой отмечены вопросы, требующие проверки.
+  </p>
+  <div id="list"></div>
+</main>
+
+<div class="savebar">
+  <span class="stat" id="stat"></span>
+  <button id="reset">Сбросить мои правки</button>
+  <button class="primary" id="download">⬇ Скачать исправленный JSON</button>
+</div>
+
+<script>
+const $=(s,r=document)=>r.querySelector(s);
+const LS='trainer11:edit:';
+let catalog=null, subjectId=null, data=null;
+
+function math(el){ if(window.renderMathInElement){try{renderMathInElement(el,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false});}catch(e){}} }
+
+async function init(){
+  catalog=await fetch('data/subjects.json').then(r=>r.json());
+  const sel=$('#subject');
+  for(const s of catalog.subjects){
+    const o=document.createElement('option'); o.value=s.id; o.textContent=(s.icon||'')+' '+s.name; sel.appendChild(o);
+  }
+  sel.addEventListener('change',()=>load(sel.value));
+  $('#filter').addEventListener('change',render);
+  $('#search').addEventListener('input',render);
+  $('#download').addEventListener('click',download);
+  $('#reset').addEventListener('click',()=>{ if(confirm('Сбросить ваши правки по этому предмету?')){localStorage.removeItem(LS+subjectId); load(subjectId);} });
+  load(catalog.subjects[0].id);
+}
+
+async function load(id){
+  subjectId=id; $('#subject').value=id;
+  data=await fetch('data/'+id+'.json?_='+Date.now()).then(r=>r.json());
+  // наложить сохранённые правки
+  const saved=JSON.parse(localStorage.getItem(LS+id)||'{}');
+  for(const q of data.questions){ const e=saved[q.id]; if(e){ if(Number.isInteger(e.answer))q.answer=e.answer; if('explanation'in e)q.explanation=e.explanation; if('needs_review'in e)q.needs_review=e.needs_review; } }
+  render();
+}
+
+function persist(q){
+  const saved=JSON.parse(localStorage.getItem(LS+subjectId)||'{}');
+  saved[q.id]={answer:q.answer,explanation:q.explanation,needs_review:q.needs_review};
+  localStorage.setItem(LS+subjectId,JSON.stringify(saved));
+}
+
+function topicTitle(tid){ return (data.topics.find(t=>t.id===tid)||{}).title||tid; }
+
+function render(){
+  const f=$('#filter').value, term=$('#search').value.trim().toLowerCase();
+  const list=$('#list'); list.innerHTML='';
+  let shown=0;
+  const rev=data.questions.filter(q=>q.needs_review).length;
+  for(const q of data.questions){
+    if(f==='review'&&!q.needs_review) continue;
+    if(term && !(q.question.toLowerCase().includes(term)||q.options.join(' ').toLowerCase().includes(term))) continue;
+    shown++;
+    const card=document.createElement('div'); card.className='q'+(q.needs_review?' review':'');
+    const opts=q.options.map((o,i)=>`<label class="opt${i===q.answer?' correct':''}"><input type="radio" name="${q.id}" ${i===q.answer?'checked':''} data-i="${i}"><span class="ot">${escapeHtml(o)}</span></label>`).join('');
+    card.innerHTML=`
+      <div class="top">
+        <span class="id">${q.id}</span>
+        <span class="chip">${escapeHtml(topicTitle(q.topic))}</span>
+        ${q.needs_review?'<span class="chip rev">на проверку</span>':''}
+      </div>
+      <div class="qtext">${escapeHtml(q.question)}</div>
+      <div class="opts">${opts}</div>
+      <textarea class="exp" placeholder="Пояснение к теме…">${escapeHtml(q.explanation||'')}</textarea>
+      <div class="row"><label><input type="checkbox" class="nr" ${q.needs_review?'checked':''}> требует проверки</label></div>`;
+    card.querySelectorAll('input[type=radio]').forEach(r=>r.addEventListener('change',e=>{ q.answer=+e.target.dataset.i; persist(q); card.querySelectorAll('.opt').forEach((l,i)=>l.classList.toggle('correct',i===q.answer)); }));
+    card.querySelector('.exp').addEventListener('input',e=>{ q.explanation=e.target.value; persist(q); });
+    card.querySelector('.nr').addEventListener('change',e=>{ q.needs_review=e.target.checked; persist(q); card.classList.toggle('review',q.needs_review); });
+    list.appendChild(card);
+    math(card);
+  }
+  if(!shown) list.innerHTML='<div class="empty">Нет вопросов по фильтру.</div>';
+  $('#stat').textContent=`${data.subject}: показано ${shown} из ${data.questions.length} · на проверку: ${rev}`;
+}
+
+function download(){
+  const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});
+  const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=subjectId+'.json';
+  document.body.appendChild(a); a.click(); a.remove();
+}
+
+function escapeHtml(s){ return (s==null?'':String(s)).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+
+window.addEventListener('DOMContentLoaded',init);
+</script>
+</body>
+</html>

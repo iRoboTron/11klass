@@ -1,0 +1,103 @@
+{
+  "title": "Тренажёр для подготовки · 11 класс",
+  "subjects": [
+    {
+      "id": "istoriya",
+      "name": "История",
+      "icon": "📜",
+      "file": "data/istoriya.json",
+      "status": "ready"
+    },
+    {
+      "id": "obshchestvoznanie",
+      "name": "Обществознание",
+      "icon": "⚖️",
+      "file": "data/obshchestvoznanie.json",
+      "status": "ready"
+    },
+    {
+      "id": "russkiy",
+      "name": "Русский язык",
+      "icon": "✍️",
+      "file": "data/russkiy.json",
+      "status": "ready"
+    },
+    {
+      "id": "literatura",
+      "name": "Литература",
+      "icon": "📖",
+      "file": "data/literatura.json",
+      "status": "ready"
+    },
+    {
+      "id": "angliyskiy",
+      "name": "Английский язык",
+      "icon": "🇬🇧",
+      "file": "data/angliyskiy.json",
+      "status": "ready"
+    },
+    {
+      "id": "geografiya",
+      "name": "География",
+      "icon": "🌍",
+      "file": "data/geografiya.json",
+      "status": "ready"
+    },
+    {
+      "id": "biologiya",
+      "name": "Биология",
+      "icon": "🧬",
+      "file": "data/biologiya.json",
+      "status": "ready"
+    },
+    {
+      "id": "fizkultura",
+      "name": "Физкультура",
+      "icon": "🏅",
+      "file": "data/fizkultura.json",
+      "status": "ready"
+    },
+    {
+      "id": "informatika",
+      "name": "Информатика",
+      "icon": "💻",
+      "file": "data/informatika.json",
+      "status": "ready"
+    },
+    {
+      "id": "algebra",
+      "name": "Алгебра",
+      "icon": "➗",
+      "file": "data/algebra.json",
+      "status": "ready"
+    },
+    {
+      "id": "geometriya",
+      "name": "Геометрия",
+      "icon": "📐",
+      "file": "data/geometriya.json",
+      "status": "ready"
+    },
+    {
+      "id": "fizika",
+      "name": "Физика",
+      "icon": "⚛️",
+      "file": "data/fizika.json",
+      "status": "ready"
+    },
+    {
+      "id": "himiya",
+      "name": "Химия",
+      "icon": "🧪",
+      "file": "data/himiya.json",
+      "status": "ready"
+    },
+    {
+      "id": "veroyatnost_statistika",
+      "name": "Вероятность и статистика",
+      "icon": "🎲",
+      "file": "data/veroyatnost_statistika.json",
+      "status": "ready"
+    }
+  ]
+}
